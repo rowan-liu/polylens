@@ -1,42 +1,390 @@
 {
-  "generated_at": "2026-12-28T06:01:37.779163+00:00",
-  "generated_at_readable": "Dec 28, 2026 06:01 UTC",
+  "generated_at": "2026-12-28T19:03:18.134324+00:00",
+  "generated_at_readable": "Dec 28, 2026 19:03 UTC",
   "topics": [
     {
       "market": {
-        "id": "8067188",
-        "question": "Bitcoin Up or Down - December 28, 12:45AM-12:50AM ET",
-        "probability": 0.005,
-        "change_24h": -0.495,
-        "volume_24h": 28838.93,
-        "score": 499.46,
-        "url": "https://polymarket.com/event/btc-updown-5m-1798436700"
+        "id": "678777",
+        "question": "Will the US strike 8 countries in 2026?",
+        "probability": 0.0,
+        "change_24h": -0.84,
+        "volume_24h": 45793.84,
+        "score": 844.66,
+        "url": "https://polymarket.com/event/will-the-us-strike-8-countries-in-2026"
+      },
+      "insight": {
+        "category": "other",
+        "en": {
+          "title": "US Strike 8 Countries Plummets",
+          "summary": "The probability crashed by 84% to 0% after recent analysis and headlines confirmed the target is unlikely to be met. Media outlets like Eroteme and PredictRips adjusted their odds as focus narrowed to specific regional actions.",
+          "drivers": [
+            "Eroteme and PredictRips reporting strike unlikelihood",
+            "Focus shifted to specific Iran and Africa actions",
+            "Lack of broad multi-nation escalation data"
+          ],
+          "why_matters": "Reflects the shifting nature of US military engagement away from wide-scale multi-country interventions toward targeted regional conflicts.",
+          "bull_case": "Sudden escalation in multiple theaters could unexpectedly push the total strike count back up to eight countries.",
+          "bear_case": "Current data shows limited geographical spread, making 8 countries statistically impossible given the timeline."
+        },
+        "zh": {
+          "title": "美打击八国概率暴跌",
+          "summary": "由于近期头条新闻和分析确认该目标不太可能实现，概率暴跌84%至0%。Eroteme和PredictRips等媒体随着焦点缩小至特定区域行动而下调了赔率。",
+          "drivers": [
+            "Eroteme与PredictRips报道打击可能性极低",
+            "军事焦点转向伊朗和非洲等特定区域",
+            "缺乏广泛的多国冲突升级数据"
+          ],
+          "why_matters": "反映出美国军事介入正从大规模的多国干预转向有针对性的区域冲突。",
+          "bull_case": "多个战场的突然升级可能会意外将总打击国家数推回八个。",
+          "bear_case": "当前数据显示地理分布有限，鉴于时间线，达到8个国家在统计上已不可能。"
+        }
+      },
+      "news": [
+        {
+          "title": "US strike on 8 countries in 2026 is unlikely | Eroteme",
+          "url": "https://www.eroteme.ai/predictions/world/us-military-action-countries-in-2026"
+        },
+        {
+          "title": "How many different countries will the US conduct military action against in 2026 odds: 8 96% (22 Dec) | PredictRips",
+          "url": "https://predictrips.com/odds/q/how-many-different-countries-will-the-us-strike-in-2026"
+        },
+        {
+          "title": "Where the US military carried out strikes in 2026",
+          "url": "https://www.washingtonexaminer.com/pentagon-posture/4833671/us-military-campaigns-2026-somalia-iran-venezuela-caribbean"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8023009",
+        "question": "USA500 ETF closes above $735 on December 28?",
+        "probability": 0.9885,
+        "change_24h": 0.5235,
+        "volume_24h": 4490.0,
+        "score": 527.15,
+        "url": "https://polymarket.com/event/usa500-etf-closes-above-735-on-december-28-2026"
+      },
+      "insight": {
+        "category": "economy",
+        "en": {
+          "title": "USA500 ETF surges to 99% probability",
+          "summary": "The USA500 ETF contract for closing above $735 on December 28 surged by 52.3% over 24 hours to reach a 99% implied probability. This extreme bullish pricing reflects strong recent market momentum and high underlying equity index valuations heading into late December.",
+          "drivers": [
+            "24-hour probability spike of 52.3%",
+            "Strong underlying equity index performance",
+            "High implied probability from recent buy-in"
+          ],
+          "why_matters": "This market reflects extreme investor confidence in sustained equity market strength through the end of the year.",
+          "bull_case": "Continued year-end market rallies and strong macroeconomic data will easily keep the ETF above the $735 threshold.",
+          "bear_case": "An unprecedented macroeconomic shock or sudden massive market sell-off before December 28 could invalidate the current near-certainty."
+        },
+        "zh": {
+          "title": "USA500 ETF概率飙升至99%",
+          "summary": "USA500 ETF在12月28日收盘高于735美元的合约在24小时内暴涨52.3%，隐含概率达到99%。这种极度看多的定价反映了近期强劲的市场动能以及年底前股市的高估值。",
+          "drivers": [
+            "24小时内概率激增52.3%",
+            "标的股票指数表现强劲",
+            "近期买入盘推动的高隐含概率"
+          ],
+          "why_matters": "该市场反映了投资者对年底前股市持续走强的极高信心。",
+          "bull_case": "持续的年底美股反弹和强劲的宏观经济数据将确保ETF轻松维持在735美元上方。",
+          "bear_case": "12月28日之前若发生前所未有的宏观经济冲击或突发性大规模抛售，可能打破当前近乎确定的局面。"
+        }
+      },
+      "news": [
+        {
+          "title": "USA500 ETF closes above $735 on December 28? | PolyScan",
+          "url": "https://polyscan.dev/m/usa500-etf-closes-above-735-on-december-28-2026"
+        },
+        {
+          "title": "USA500 ETF Close Threshold December 22 | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/finance/stocks/usa500-etf-closes-above-on-december-22-2026"
+        },
+        {
+          "title": "Will USA500 ETF Hit $720 This Week? Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/finance/stocks/will-usa500-etf-hit-week-of-december-21-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8077788",
+        "question": "Bitcoin Up or Down - December 28, 1:00PM-2:00PM ET",
+        "probability": 0.055,
+        "change_24h": -0.445,
+        "volume_24h": 24991.77,
+        "score": 449.4,
+        "url": "https://polymarket.com/event/btc-updown-1h-1798480800"
+      },
+      "insight": {
+        "category": "crypto",
+        "en": {
+          "title": "Bitcoin Up or Down - December 28, 1:00PM-2:00PM ET",
+          "summary": "Insight generation encountered an error. Raw market data shown.",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "Please check API keys and retry."
+        },
+        "zh": {
+          "title": "Bitcoin Up or Down - December 28, 1:00PM-2:00PM ET",
+          "summary": "洞察生成遇到错误，仅显示市场原始数据。",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "请检查 API 密钥后重试。"
+        }
+      },
+      "news": [
+        {
+          "title": "Bitcoin Fails to Hold $50K — 5 Tests for Final Week of 2026 | Midday Dec 25",
+          "url": "https://www.youtube.com/watch?v=flHAHAFhsj8"
+        },
+        {
+          "title": "Bitcoin Above which price on December 28? Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/crypto/bitcoin/bitcoin-above-on-december-28-2026"
+        },
+        {
+          "title": "Bitcoin Christmas Rally Fades as Gold Heads for Worst Year Since 2013",
+          "url": "https://coinalertnews.com/news/2026/12/26/bitcoin-rally-fades-gold-slides"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022952",
+        "question": "Tesla (TSLA) Up or Down on December 28?",
+        "probability": 0.0345,
+        "change_24h": -0.4405,
+        "volume_24h": 1743.95,
+        "score": 443.74,
+        "url": "https://polymarket.com/event/tsla-up-or-down-on-december-28-2026"
+      },
+      "insight": {
+        "category": "business",
+        "en": {
+          "title": "TSLA Plunges as December 28 Nears",
+          "summary": "Tesla's prediction market probability plummeted 44% to 3% as technical analysis from Wicked Stocks and options expiration data pointed toward stagnant year-end trading near $394. The shift reflects declining expectations of a sharp directional breakout ahead of the New Year's holiday week.",
+          "drivers": [
+            "Wicked Stocks technical analysis targeting $394 levels",
+            "New Year's week options expiration playbook data",
+            "Fading volume ahead of December 28 market close"
+          ],
+          "why_matters": "It demonstrates how holiday-thinned liquidity and technical resistance levels deflate speculative retail trading momentum in high-beta growth stocks.",
+          "bull_case": "A late-December short squeeze above $380 could spark unexpected upward momentum heading into the final trading days.",
+          "bear_case": "Low holiday liquidity and bearish technical resistance will likely pin the stock well below breakout thresholds."
+        },
+        "zh": {
+          "title": "特斯拉期权临期暴跌",
+          "summary": "随着Wicked Stocks的技术分析显示年底股价料将横盘于394美元附近，特斯拉预测市场概率暴跌44%至3%。这一变化反映出市场对新年假期前出现方向性突破的预期正在降温。",
+          "drivers": [
+            "Wicked Stocks指向394美元的技术分析",
+            "新年周期权到期策略数据发布",
+            "12月28日收盘前交易量持续萎缩"
+          ],
+          "why_matters": "这表明假期期间缩减的流动性和技术阻力位正在削弱高贝塔成长股的投机动能。",
+          "bull_case": "12月下旬突破380美元的逼空行情可能在最后交易日引发意外上涨。",
+          "bear_case": "假期流动性枯竭和看空技术阻力将使股价牢牢受压于突破门槛之下。"
+        }
+      },
+      "news": [
+        {
+          "title": "Will TSLA Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction-stocks/TSLA"
+        },
+        {
+          "title": "Tesla (TSLA) closes above ___ on December 28? | Polepick",
+          "url": "https://polepick.com/event/tsla-close-above-on-december-28-2026"
+        },
+        {
+          "title": "New Year's Week Playbook (Dec 28–31): Thu Expiration, Tax Cutoff & $TSLA / $SPCX | Options Lab Ep. 3",
+          "url": "https://www.youtube.com/watch?v=j10UZpbRVWI"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "7985518",
+        "question": "Will the price of Ethereum be above $1,600 on December 29?",
+        "probability": 0.115,
+        "change_24h": -0.415,
+        "volume_24h": 16183.77,
+        "score": 419.21,
+        "url": "https://polymarket.com/event/ethereum-above-1600-on-december-29-2026"
+      },
+      "insight": {
+        "category": "crypto",
+        "en": {
+          "title": "ETH Crashes Below $1,600 Before Expiry",
+          "summary": "Ethereum's price plunged to $1,533, crashing the probability of closing above $1,600 down to 12% with a massive 41.5% drop in 24 hours. Spot ETF outflows and shifting bracket odds toward $1,500-$1,600 accelerated the bearish momentum just one day before settlement.",
+          "drivers": [
+            "Spot Ethereum ETF sustained capital outflows",
+            "ETH spot price dropping to $1,533",
+            "Polymarket brackets shifting to $1,500-$1,600 range"
+          ],
+          "why_matters": "This steep decline highlights ongoing weakness in institutional demand and spot ETF channels for Ethereum as the year closes.",
+          "bull_case": "A sudden reversal in spot Ethereum ETF outflows could trigger a sharp relief rally back above $1,600 before settlement.",
+          "bear_case": "Persistent selling pressure and macroeconomic headwinds will keep ETH pinned below $1,600 as the December 29 expiry arrives."
+        },
+        "zh": {
+          "title": "以太坊跌破1600美元",
+          "summary": "以太坊现货价格暴跌至1533美元，导致其在12月29日收于1600美元上方的概率骤降至12%，24小时跌幅高达41.5%。现货ETF持续资金流出以及多空区间向1500-1500美元段倾斜，在结算前夕加速了看跌情绪。",
+          "drivers": [
+            "现货以太坊ETF持续出现资金流出",
+            "ETH现货价格下挫至1533美元",
+            "Polymarket预测区间向1500-1600美元倾斜"
+          ],
+          "why_matters": "这次急剧下跌凸显了年底临近之际，以太坊机构需求和现货ETF渠道的持续疲软。",
+          "bull_case": "现货以太坊ETF资金流出的突然逆转可能在结算前引发强劲的反弹。",
+          "bear_case": "持续的抛压和宏观经济逆风将使ETH在12月29日到期时继续受阻于1600美元下方。"
+        }
+      },
+      "news": [
+        {
+          "title": "Ethereum Price on December 29? Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/crypto/ethereum/ethereum-price-on-december-29-2026"
+        },
+        {
+          "title": "Ethereum Above which price on December 29? Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/crypto/ethereum/ethereum-above-on-december-29-2026"
+        },
+        {
+          "title": "Ethereum price on December 29? · Polymarket · ProbaView",
+          "url": "https://www.probaview.com/event/polymarket/ethereum-price-on-december-29-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022990",
+        "question": "Micron (MU) Up or Down on December 28?",
+        "probability": 0.03,
+        "change_24h": -0.405,
+        "volume_24h": 1228.55,
+        "score": 408.09,
+        "url": "https://polymarket.com/event/mu-up-or-down-on-december-28-2026"
+      },
+      "insight": {
+        "category": "business",
+        "en": {
+          "title": "Micron Plummets 40.5% Ahead of Ex-Dividend Date",
+          "summary": "Micron shares dropped sharply by $53 in a single day despite beating earnings estimates, heading toward the December 28 ex-dividend date. This intense sell-off caused the Polymarket probability of an 'Up' close to collapse by 40.5% down to 3%.",
+          "drivers": [
+            "Micron stock fell $53 in a single day despite beating estimates",
+            "Heavy selling pressure ahead of the December 28 ex-dividend date",
+            "Stock experienced a four-day slide down to $760.19"
+          ],
+          "why_matters": "The dramatic drop highlights how severe pre-dividend profit-taking can overwhelm strong earnings reports in high-flying semiconductor stocks.",
+          "bull_case": "Bargain hunters rushing to buy the dip ahead of the December 28 ex-dividend date could trigger a sharp technical rebound.",
+          "bear_case": "Ongoing heavy institutional selling and momentum loss heading into the ex-dividend date will keep the stock trending downward."
+        },
+        "zh": {
+          "title": "美光除息日前暴跌导致预测概率崩盘",
+          "summary": "尽管美光财报超预期，但股价仍在单日内暴跌53美元，逼近12月28日除息日。这轮抛售导致Polymarket上“收盘上涨”的概率暴跌40.5%至3%。",
+          "drivers": [
+            "美光财报超预期但股价单日暴跌53美元",
+            "12月28日除息日前夕遭遇沉重抛售压力",
+            "股价经历四连跌回落至760.19美元"
+          ],
+          "why_matters": "此次暴跌凸显出在半导体牛股中，除息前的获利了结如何压倒强劲的财报利好。",
+          "bull_case": "抄底资金在12月28日除息日前涌入，可能引发强劲的技术性反弹。",
+          "bear_case": "机构持续抛售与动能丧失将压制股价在除息日前继续走低。"
+        }
+      },
+      "news": [
+        {
+          "title": "Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fell-53-single-day-135649363.html"
+        },
+        {
+          "title": "Micron Fell $53 in a Single Day After Beating Estimates—Why I Can’t Stop Buying Ahead of the Dec. 28 Dividend - 24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/micron-fell-53-in-a-single-day-after-beating-estimates-why-i-cant-stop-buying-ahead-of-the-dec-28-dividend"
+        },
+        {
+          "title": "Micron (MU) Up or Down on December 28? Polymarket Odds | Kellian",
+          "url": "https://kellian.app/question/mu-up-or-down-on-december-28-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022984",
+        "question": "Will Tesla (TSLA) close above $380 on December 28?",
+        "probability": 0.95,
+        "change_24h": 0.3985,
+        "volume_24h": 1747.64,
+        "score": 401.74,
+        "url": "https://polymarket.com/event/tsla-close-above-380-on-december-28-2026"
+      },
+      "insight": {
+        "category": "stocks",
+        "en": {
+          "title": "Will Tesla (TSLA) close above $380 on December 28?",
+          "summary": "Insight generation encountered an error. Raw market data shown.",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "Please check API keys and retry."
+        },
+        "zh": {
+          "title": "Will Tesla (TSLA) close above $380 on December 28?",
+          "summary": "洞察生成遇到错误，仅显示市场原始数据。",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "请检查 API 密钥后重试。"
+        }
+      },
+      "news": [
+        {
+          "title": "Tesla (TSLA) closes above ___ on December 28? | Polepick",
+          "url": "https://polepick.com/event/tsla-close-above-on-december-28-2026"
+        },
+        {
+          "title": "Will TSLA Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction-stocks/TSLA"
+        },
+        {
+          "title": "Tesla Stock Price Analysis | Top $TSLA Levels To Watch for December 28th, 2026",
+          "url": "https://www.youtube.com/watch?v=1Lilhs77gTw"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8078822",
+        "question": "Bitcoin Up or Down - December 28, 1:50PM-1:55PM ET",
+        "probability": 0.105,
+        "change_24h": -0.395,
+        "volume_24h": 13701.37,
+        "score": 399.14,
+        "url": "https://polymarket.com/event/btc-updown-5m-1798483800"
       },
       "insight": {
         "category": "crypto",
         "en": {
           "title": "Bitcoin Fails to Hold $50K",
-          "summary": "Bitcoin's probability crashed after failing to hold the $50,000 threshold following a brief Christmas Day rally. The failure to sustain key psychological levels amid low holiday trading volume triggered heavy selling pressure.",
+          "summary": "Bitcoin's probability dropped 39.5% to 10% after failing to hold the $50K level during Christmas week. Thin ETF demand and a Christmas rally fade to around $46,684 crushed upward momentum.",
           "drivers": [
-            "Bitcoin failed to hold $50,000 after a Christmas Day spike",
-            "Low holiday trading volume exacerbated downside volatility",
-            "Prices dropped toward the $48,000 range heading into December 28"
+            "Bitcoin failed to hold $50K key psychological level",
+            "Christmas rally faded with thin spot ETF demand",
+            "BTC dropped to $46,684 amid $77M ETF outflows"
           ],
-          "why_matters": "The inability to defend $50,000 heading into year-end highlights fragile crypto market structure and persistent holiday liquidity risks.",
-          "bull_case": "A sudden surge in post-holiday ETF inflows pushes Bitcoin back above key resistance levels before the resolution window.",
-          "bear_case": "Continued failure to defend $48,000 leads to accelerated liquidations as holiday liquidity remains extremely thin."
+          "why_matters": "The failure to sustain year-end rallies highlights ongoing institutional exhaustion and fragile liquidity in holiday crypto trading.",
+          "bull_case": "A sudden rebound above $47,800 resistance could trigger short-covering toward the $51,100 upside target.",
+          "bear_case": "Persistent ETF outflows and weak volume will likely drag BTC back toward its December low of $43,018."
         },
         "zh": {
-          "title": "比特币跌破5万美元",
-          "summary": "在圣诞节当天短暂冲高后，比特币未能守住5万美元关口，导致市场概率归零。假期期间交易量低迷加剧了下行抛压，价格向4.8万美元区间回落。",
+          "title": "比特币未能守住5万美元",
+          "summary": "在圣诞周未能守住5万美元关口后，比特币上涨概率暴跌39.5%至10%。ETF需求疲软以及圣诞反弹行情消退至46,684美元左右，彻底击碎了上涨动能。",
           "drivers": [
-            "圣诞节冲高后未能守住50,000美元关口",
-            "假日期间交易量低迷加剧了下跌波动",
-            "价格在12月28日前夕向48,000美元滑落"
+            "比特币未能守住5万美元的关键心理关口",
+            "圣诞反弹消退且现货ETF需求维持薄弱",
+            "受7700万美元ETF资金流出影响跌至46,684美元"
           ],
-          "why_matters": "年底前未能守住5万美元凸显了加密市场结构的脆弱性以及假期流动性风险。",
-          "bull_case": "假期后ETF资金流入激增，在结算窗口关闭前将比特币推回关键阻力位上方。",
-          "bear_case": "由于假期流动性极度薄弱，若继续失守4.8万美元将导致清算加速。"
+          "why_matters": "年底反弹行情的失败凸显了假期加密货币交易中机构动能的枯竭与流动性的脆弱。",
+          "bull_case": "若意外反弹突破47,800美元阻力位，可能触发空头回补并直指51,100美元的目标位。",
+          "bear_case": "持续的ETF资金外流和低迷的交易量可能会将BTC进一步拖向43,018美元的12月低点。"
         }
       },
       "news": [
@@ -49,528 +397,260 @@
           "url": "https://www.youtube.com/watch?v=flHAHAFhsj8"
         },
         {
-          "title": "Bitcoin tops $50,000 on Christmas Day, ends just below",
-          "url": "https://coindesk.cc/index.php/story/2026/12/bitcoin-tops-50000-christmas-day-first-time-december"
+          "title": "Bitcoin Price Forecast — BTC-USD ($46,684) $51,100 Upside Target on Quantum Relief and $77M ETF Outflow",
+          "url": "https://www.tradingnews.com/news/bitcoin-btc-usd-at-46684-eyes-51100-usd-target-405m-crypto-shorts-liquidate"
         }
       ]
     },
     {
       "market": {
-        "id": "8057225",
-        "question": "Bitcoin Up or Down on December 28?",
-        "probability": 0.095,
-        "change_24h": -0.405,
-        "volume_24h": 15485.81,
-        "score": 409.19,
-        "url": "https://polymarket.com/event/btc-updown-1d-1798390800"
-      },
-      "insight": {
-        "category": "crypto",
-        "en": {
-          "title": "Bitcoin Faces Sharp Drop in Prediction Market",
-          "summary": "Bitcoin's probability on December 28 dropped by 40.5% as prediction markets priced in tight trading ranges between $48,000 and $52,000. Recent data shows active dip-buying with lower wicks on technical candles, yet overall market volume remains thin at around $3,328.",
-          "drivers": [
-            "Prediction market volume remains thin at $3,328",
-            "Trading range concentrated heavily in $48,000-$50,000 bracket",
-            "Technical candles show active dip-buying with lower wicks"
-          ],
-          "why_matters": "Low liquidity and tight range-bound pricing reflect cautious positioning among crypto speculators ahead of year-end expiry.",
-          "bull_case": "Active dip-buying and strong support near the $46,000–$48,000 range could trigger a late surge above key strike prices.",
-          "bear_case": "Extremely low overall market volume and concentrated selling pressure below $50,000 will likely trap prices in the current lower range."
-        },
-        "zh": {
-          "title": "比特币预测市场概率暴跌",
-          "summary": "由于预测市场计入4.8万至5.2万美元的窄幅震荡区间，12月28日比特币相关合约概率大跌40.5%。最新数据显示技术形态出现下影线显示有积极的逢低买盘，但整体市场交易量依然薄弱。",
-          "drivers": [
-            "预测市场整体交易量维持在3,328美元的低位",
-            "交易区间高度集中在48,000至50,000美元",
-            "技术K线带有长下影线显示有买盘逢低吸纳"
-          ],
-          "why_matters": "低流动性与狭窄的区间定价反映了加密货币投机者在年底到期前的谨慎持仓心态。",
-          "bull_case": "46,000至48,000美元附近的积极逢低买盘和强支撑可能引发尾盘拉升。",
-          "bear_case": "极低的整体市场交易量以及50,000美元下方的集中抛压将使价格继续受困于低位。"
-        }
-      },
-      "news": [
-        {
-          "title": "Bitcoin Price on December 28? Odds | Lines.com",
-          "url": "https://www.lines.com/prediction-markets/crypto/bitcoin/bitcoin-price-on-december-28-2026"
-        },
-        {
-          "title": "Bitcoin Forecast and BTC/USD Analysis for December 28, 2026 - FOREX24.PRO",
-          "url": "https://forex24.pro/bitcoin-forecast/bitcoin-forecast-and-btc-usd-analysis-for-december-28-2026"
-        },
-        {
-          "title": "Bitcoin price on December 28?: koeficientët | DexTrading",
-          "url": "https://dextrading.com/sq/predictions/bitcoin-price-on-december-28-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "6018065",
-        "question": "Houthis capture Taiz city by December 31?",
-        "probability": 0.256,
-        "change_24h": -0.3955,
-        "volume_24h": 154956.2,
-        "score": 400.69,
-        "url": "https://polymarket.com/event/houthis-capture-taiz-city-by-december-31"
-      },
-      "insight": {
-        "category": "other",
-        "en": {
-          "title": "Houthi Taiz Capture Odds Crash",
-          "summary": "The probability of a Houthi capture of Taiz plummeted 39.6% to 26% following conflicting reports over territorial gains. Initial optimism spiked after claims of capturing the castle overlooking Yemen's third-largest city, but subsequent verification failures drove the sell-off.",
-          "drivers": [
-            "Houthi officials claimed control of the Taiz castle",
-            "Conflicting reports on territorial control emerged",
-            "Rapid profit-taking after initial odds surged to 64%"
-          ],
-          "why_matters": "The volatility underscores the high risks of trading localized military conflicts on prediction markets based on unverified social media reports.",
-          "bull_case": "Confirmed visual evidence of Houthi forces securing key high ground in central Taiz could rapidly push shares back above 60%.",
-          "bear_case": "Pro-government reinforcements successfully repelling the advance and holding the castle will drive the contract price to zero."
-        },
-        "zh": {
-          "title": "胡塞武装攻占塔伊兹概率骤降",
-          "summary": "由于对领土控制权的报道相互矛盾，胡塞武装在12月31日前攻占塔伊兹的概率暴跌39.6%至26%。此前，由于宣称攻占俯瞰该市的城堡，市场一度飙升至64%，但随后的信息证实乏力导致了抛售。",
-          "drivers": [
-            "胡塞官员宣称控制了塔伊兹城堡",
-            "关于领土控制的报道出现冲突",
-            "概率飙升至64%后引发获利回吐"
-          ],
-          "why_matters": "这种剧烈波动凸显了在预测市场上根据未经证实的社交媒体报道交易局部军事冲突的高风险。",
-          "bull_case": "若有确凿的视觉证据表明胡塞武装巩固了核心制高点，概率可能迅速回升至60%以上。",
-          "bear_case": "政府军增援部队成功击退进攻并守住城堡，将使该合约价格归零。"
-        }
-      },
-      "news": [
-        {
-          "title": "Taiz capture odds: December 31 Yes near 64%",
-          "url": "https://memcool.app/blog/taiz-capture-odds"
-        },
-        {
-          "title": "Polymarket Copy Trading on X: \"Houthi officials say their forces have taken the castle overlooking Taiz, Yemen's third-largest city…\"",
-          "url": "https://x.com/PolyAlertHub/status/2136886299818672173"
-        },
-        {
-          "title": "Houthis capture Taiz by...? (castle) Odds: Predict on Solana",
-          "url": "https://dextrading.com/predictions/houthis-capture-taiz-byptptpt-castle?o=6018065&s=yes"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "8065889",
-        "question": "Bitcoin Up or Down - December 28, 12:00AM-1:00AM ET",
-        "probability": 0.815,
-        "change_24h": 0.315,
-        "volume_24h": 23245.77,
-        "score": 319.37,
-        "url": "https://polymarket.com/event/btc-updown-1h-1798434000"
-      },
-      "insight": {
-        "category": "crypto",
-        "en": {
-          "title": "Bitcoin Surges on Christmas Rally",
-          "summary": "Bitcoin climbed significantly over the holiday weekend, trading near the $48,000 to $50,000 range. The 31.5% surge in market probability follows a recovery from its early December lows.",
-          "drivers": [
-            "Bitcoin recovered 13.7% from its December 5 low of $43,018",
-            "Holiday trading volume supported upward price momentum near $50K",
-            "Markets closed on Christmas Day reduced immediate downside macro pressure"
-          ],
-          "why_matters": "This year-end price action dictates whether Bitcoin closes out 2026 above critical psychological resistance levels.",
-          "bull_case": "Momentum from the Christmas recovery pushes Bitcoin to break firmly past $50,000 by the hourly deadline.",
-          "bear_case": "Failure to hold $50,000 triggers profit-taking, causing a sharp reversal below the critical strike threshold."
-        },
-        "zh": {
-          "title": "比特币圣诞反弹大幅飙升",
-          "summary": "比特币在圣诞周末期间大幅上涨，交投于4.8万至5万美元区间。市场概率暴涨31.5%源于其从12月初低点的强劲反弹。",
-          "drivers": [
-            "自12月5日43,018美元低点反弹13.7%",
-            "假期交易量支撑价格向5万美元关口靠拢",
-            "圣诞节传统市场休市减轻了宏观下行压力"
-          ],
-          "why_matters": "年底的这一价格走势决定了比特币能否在2026年收盘时守住关键的心理阻力位。",
-          "bull_case": "圣诞反弹的强劲势头推动比特币在截止时间前突破50,000美元关口。",
-          "bear_case": "未能守住5万美元引发获利回吐，导致价格跌破关键行权阈值。"
-        }
-      },
-      "news": [
-        {
-          "title": "Bitcoin Fails to Hold $50K — 5 Tests for Final Week of 2026 | Midday Dec 25",
-          "url": "https://www.youtube.com/watch?v=flHAHAFhsj8"
-        },
-        {
-          "title": "Bitcoin price on December 28?: koefitsiendid, ennusta Solanal",
-          "url": "https://dextrading.com/et/predictions/bitcoin-price-on-december-28-2026"
-        },
-        {
-          "title": "Bitcoin price on December 28?: koeficientët | DexTrading",
-          "url": "https://dextrading.com/sq/predictions/bitcoin-price-on-december-28-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "5194642",
-        "question": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-        "probability": 0.713,
-        "change_24h": 0.277,
-        "volume_24h": 3672.26,
-        "score": 280.56,
-        "url": "https://polymarket.com/event/will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026"
+        "id": "1436464",
+        "question": "Will the 2026 trade deficit be between 1T and 1.1T?",
+        "probability": 0.8105,
+        "change_24h": 0.371,
+        "volume_24h": 501.99,
+        "score": 373.7,
+        "url": "https://polymarket.com/event/will-the-2026-trade-deficit-be-between-1t-and-1pt1t"
       },
       "insight": {
         "category": "economy",
         "en": {
-          "title": "Miami Home Value Surge Drives Up Odds",
-          "summary": "The prediction market probability jumped 27.7% to 71% as recent Miami-Dade real estate reports showed steady price appreciation, with single-family median prices reaching $706,000 in October 2026. This upward momentum brings home values closer to the targeted $851,000 to $870,000 year-end bracket.",
+          "title": "Will the 2026 trade deficit be between 1T and 1.1T?",
+          "summary": "Insight generation encountered an error. Raw market data shown.",
           "drivers": [
-            "October 2026 Miami-Dade single-family median rose to $706,000",
-            "Southern Florida home prices continue climbing despite fewer sales",
-            "Rapid price appreciation closing gap to $851K-$870K target"
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
           ],
-          "why_matters": "Accurate forecasting of Miami's median home value highlights regional economic resilience and shifts in luxury real estate capital flows.",
-          "bull_case": "Continued inventory shortages and steady price gains will push median values directly into the target band.",
-          "bear_case": "Slowing transaction volume and falling sales numbers in Florida could stall price growth below the $851,000 threshold."
+          "why_matters": "Please check API keys and retry."
         },
         "zh": {
-          "title": "迈阿密房价上涨推高预测概率",
-          "summary": "由于迈阿密-戴德县房地产报告显示价格稳步上涨（2026年10月单户住宅中位价达706,000美元），预测市场概率大幅飙升27.7%至71%。这种上升势头使年末房价逐渐逼近851,000至870,000美元的目标区间。",
+          "title": "Will the 2026 trade deficit be between 1T and 1.1T?",
+          "summary": "洞察生成遇到错误，仅显示市场原始数据。",
           "drivers": [
-            "2026年10月迈阿密-戴德县单户住宅中位价升至70.6万美元",
-            "尽管成交量减少，南佛罗里达州房价持续攀升",
-            "价格快速上涨正在缩小与85万-87万美元目标的差距"
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
           ],
-          "why_matters": "准确预测迈阿密房价中位数反映了区域经济韧性及高端房产资金流向的变化。",
-          "bull_case": "持续的供应短缺和稳健的价格涨幅将把中位价直接推入目标区间。",
-          "bear_case": "佛罗里达州交易量放缓和销售数据下滑可能会阻碍房价涨幅，使其低于851,000美元。"
+          "why_matters": "请检查 API 密钥后重试。"
         }
       },
       "news": [
         {
-          "title": "What will the median home value in Miami be on December 31?",
-          "url": "https://antecipanews.com.br/mercado/will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026"
+          "title": "MacroGlide on Instagram: \"The U.S. recorded a combined goods trade deficit of $1.02 trillion with seven trading partners betwe…\"",
+          "url": "https://www.instagram.com/p/Dha7WiwgNKJ"
         },
         {
-          "title": "Miami Housing Market: 2026 in Review and 2027 Outlook",
-          "url": "https://www.theprimogroup.com/blog/housing-market-2026-review-2027-outlook"
+          "title": "Thai exports surge 29.7% in Nov but 11-month trade gap hits THB2.4tn",
+          "url": "https://www.nationthailand.com/business/economy/40075066"
         },
         {
-          "title": "Miami Housing Market",
-          "url": "https://movewithmomentum.com/market/miami"
+          "title": "ENEOS Holdings Inc. ADR (JXHLY) Financials - The Wall Street Journal",
+          "url": "https://www.wsj.com/market-data/stock/jxhly/financials/balance-sheet/annual"
         }
       ]
     },
     {
       "market": {
-        "id": "8023001",
-        "question": "EWY (EWY) Up or Down on December 28?",
-        "probability": 0.115,
-        "change_24h": -0.275,
-        "volume_24h": 533.0,
-        "score": 277.73,
-        "url": "https://polymarket.com/event/ewy-up-or-down-on-december-28-2026"
-      },
-      "insight": {
-        "category": "economy",
-        "en": {
-          "title": "EWY ETF Drops Amid Trump Export Controls",
-          "summary": "The South Korea ETF (EWY) probability of closing up has plunged to 12% following a sharp 24-hour drop. This downward pressure is driven by President Trump signing strict new semiconductor export controls, impacting key Korean tech equities.",
-          "drivers": [
-            "Trump signing new semiconductor export control legislation",
-            "Semiconductor sector falling 0.90% in recent market close",
-            "Heavy liquidity shifts and bearish weekend price expectations"
-          ],
-          "why_matters": "US-led tech trade restrictions directly impact South Korea's heavy-weight semiconductor exporters, threatening broader market indexes.",
-          "bull_case": "A broader Santa Claus rally could lift global equities and spark an unexpected rebound in Korean shares.",
-          "bear_case": "Stricter US export controls on semiconductors will continue to weigh heavily on South Korea's tech-heavy index."
-        },
-        "zh": {
-          "title": "韩国ETF受出口管制打击暴跌",
-          "summary": "由于24小时内大幅下挫，韩国ETF（EWY）收盘上涨的概率已跌至12%。这一跌势主要受到特朗普签署新的半导体出口管制法案以及韩国芯片股走弱的拖累。",
-          "drivers": [
-            "特朗普签署严厉的半导体出口管制法案",
-            "半导体板块在近期美股收盘时下跌0.90%",
-            "周末永续合约价格显示市场情绪极度悲观"
-          ],
-          "why_matters": "美国主导的技术贸易限制直接冲击了韩国的重镇半导体出口商，并拖累整体指数。",
-          "bull_case": "更广泛的圣诞老人行情可能提振全球股市，并引发韩国股票的意外反弹。",
-          "bear_case": "美国对半导体实施更严格的出口管制，将继续重压韩国以科技股为主的指数。"
-        }
-      },
-      "news": [
-        {
-          "title": "EWY (EWY) Up or Down on December 28? | PolyScan",
-          "url": "https://polyscan.dev/m/ewy-up-or-down-on-december-28-2026"
-        },
-        {
-          "title": "What will South Korea ETF (EWY) hit Week of December 28 2026? | Worm",
-          "url": "https://www.worm.wtf/event/will-ewy-hit-week-of-december-28-2026"
-        },
-        {
-          "title": "Will South Korea ETF (EWY) hit (HIGH) $132 Week of December 28 2026? | PolyScan",
-          "url": "https://polyscan.dev/m/will-ewy-reach-132-by-december-28-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "3359140",
-        "question": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
-        "probability": 0.645,
-        "change_24h": 0.245,
-        "volume_24h": 1229.33,
-        "score": 248.09,
-        "url": "https://polymarket.com/event/will-apples-market-capitalization-be-between-5pt00t-and-5pt50t-at-the-end-of-2026-1785882876127"
+        "id": "8022969",
+        "question": "Will Google (GOOGL) close above $290 on December 28?",
+        "probability": 0.755,
+        "change_24h": 0.36,
+        "volume_24h": 851.27,
+        "score": 362.93,
+        "url": "https://polymarket.com/event/googl-close-above-290-on-december-28-2026"
       },
       "insight": {
         "category": "business",
         "en": {
-          "title": "Apple Market Cap Surge to $5.25T",
-          "summary": "Apple's market capitalization probability surged to 64% with a 24.5% daily gain, driven by strong year-end macroeconomic data and projections. TradingPlatforms reports increasing confidence that Apple could approach the $6 trillion milestone.",
+          "title": "Google Nears $290 Ahead of December 28",
+          "summary": "Alphabet (GOOGL) shares are trading near $289 just before the December 28 market open, driving the prediction market probability up 36% to 76%. The sharp upward movement reflects strong pre-market positioning as the stock sits just one dollar below the $290 threshold following recent weekly closes.",
           "drivers": [
-            "TradingPlatforms projections suggesting a push toward $6 trillion",
-            "Strong year-end stock performance closing near $345",
-            "Polymarket heavy capital rotation into the $4.50T-$5.50T brackets"
+            "GOOGL trading at $289 near the threshold",
+            "Market re-opening on Monday, December 28",
+            "Strong momentum from prior weekly closes"
           ],
-          "why_matters": "Reaching a $5.25 trillion valuation cements Apple's dominance as the world's most valuable enterprise amidst shifting tech landscapes.",
-          "bull_case": "Persistent hardware demand and high-margin service revenue could easily push Apple past the $5.5 trillion threshold by year-end 2026.",
-          "bear_case": "Macroeconomic headwinds, regulatory pressures, or slowing iPhone upgrades could cap valuation below the $5.0 trillion mark."
+          "why_matters": "This market highlights how tightly prediction contracts track intraday equity pricing right at crucial strike prices.",
+          "bull_case": "A minor morning gap-up of just 0.4% at the December 28 open will instantly trigger a 'Yes' resolution.",
+          "bear_case": "Profit-taking or slight morning macroeconomic headwinds could easily push the stock below $289, killing the 'Yes' outcome."
         },
         "zh": {
-          "title": "苹果市值预期飙升",
-          "summary": "得益于强劲的年终宏观数据和市场预测，苹果市值落在5.00万亿至5.50万亿美元区间的概率暴增至64%，单日涨幅达24.5%。TradingPlatforms等机构的报告显示，市场对其冲击更高市值里程碑的信心正在增强。",
+          "title": "谷歌逼近290美元大关",
+          "summary": "Alphabet (GOOGL) 股价在12月28日开盘前交投于289美元附近，推动预测市场概率大涨36%至76%。这一剧烈变动反映出随着股价逼近290美元关口，市场资金在开盘前进行了强烈的押注调整。",
           "drivers": [
-            "TradingPlatforms预测苹果有望向6万亿市值迈进",
-            "股价年终收盘走高至345美元附近的强劲表现",
-            "Polymarket资金向4.5万亿至5.5万亿区间大举集中"
+            "GOOGL股价现报289美元逼近目标",
+            "12月28日星期一市场即将恢复交易",
+            "此前强劲的周线收盘奠定良好动能"
           ],
-          "why_matters": "突破5.25万亿美元的估值将巩固苹果作为全球最具价值企业的绝对主导地位。",
-          "bull_case": "强劲的硬件需求和高利润服务收入可能推动苹果在2026年底前轻易突破5.5万亿美元大关。",
-          "bear_case": "宏观经济阻力、监管压力或iPhone升级放缓可能将估值压低至5.0万亿美元以下。"
+          "why_matters": "该市场凸显了预测合约在关键行权价附近对日内股票定价的紧密追踪特性。",
+          "bull_case": "12月28日开盘时只需微涨0.4%便可直接触发“是”的结果。",
+          "bear_case": "若出现获利回吐或早盘宏观逆风，股价轻微回落即会宣告“是”的押注失败。"
         }
       },
       "news": [
         {
-          "title": "Apple’s Market Cap end of 2026? Odds & Smart Money | Kellian",
-          "url": "https://kellian.app/question/apples-market-cap-end-of-2026"
+          "title": "Will GOOG Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction/stocks/GOOG"
         },
         {
-          "title": "Apple’s Market Cap end of 2026? Odds - $4.50-$5.00T 55¢",
-          "url": "https://prediction.com/odds/apple-s-market-cap-end-of-2026/76352"
+          "title": "Alphabet (GOOGL) Stock Price, Quote, Forecast & News | TECHi",
+          "url": "https://www.techi.com/quote/GOOGL"
         },
         {
-          "title": "Apple Could Become the First Company to Reach $6 Trillion Market Cap | Kantan.News",
-          "url": "https://kantan.news/news/apple-could-become-the-first-company-to-reach-6-trillion-market-cap"
+          "title": "Will Google (GOOGL) close above $290 on December 28? | PolyScan",
+          "url": "https://polyscan.dev/m/googl-close-above-290-on-december-28-2026"
         }
       ]
     },
     {
       "market": {
-        "id": "7404277",
-        "question": "Will Hezbollah target Israel by December 31, 2026?",
-        "probability": 0.1175,
-        "change_24h": -0.213,
-        "volume_24h": 13987.1,
-        "score": 217.15,
-        "url": "https://polymarket.com/event/will-hezbollah-target-israel-by-december-31-2026"
+        "id": "8022966",
+        "question": "Opendoor (OPEN) Up or Down on December 28?",
+        "probability": 0.145,
+        "change_24h": -0.355,
+        "volume_24h": 1184.06,
+        "score": 358.07,
+        "url": "https://polymarket.com/event/open-up-or-down-on-december-28-2026"
       },
       "insight": {
-        "category": "geopolitics",
+        "category": "business",
         "en": {
-          "title": "Hezbollah Focus Shifts Inward Amid Lebanese Strife",
-          "summary": "The probability dropped sharply to 12% following intense internal clashes between Hezbollah and the Lebanese government near Beirut Airport on December 26, 2026. This domestic political crisis has temporarily overshadowed cross-border hostilities with Israel, despite ongoing IDF airstrikes in the Bekaa region.",
+          "title": "Opendoor Drops on Cash Flow Pressure",
+          "summary": "Opendoor's probability crashed 35.5% to 14% amid persistent cash flow pressures and broader real estate headwinds. Despite a brief 8% intraday bounce to $1.205 following a broader market rally, investor confidence remains deeply shaken.",
           "drivers": [
-            "Hezbollah engaged in domestic power struggles near Beirut Airport on December 21-26",
-            "IDF killed high-ranking Hezbollah figures during internal Lebanese clashes on December 26",
-            "Israel's Northern Command reported Hezbollah rebuilding forces, prompting local defensive focus"
+            "Severe cash flow and liquidity pressures weighing on valuation",
+            "Persistent macroeconomic headwinds in the US housing market",
+            "Short-lived 8% intraday bounce failing to reverse the broader slump"
           ],
-          "why_matters": "A preoccupied Hezbollah shifts the geopolitical risk matrix, temporarily reducing the likelihood of a coordinated multi-front escalation against Israel.",
-          "bull_case": "Hezbollah rapidly consolidates domestic control in Lebanon and pivots back to external aggression against Israel.",
-          "bear_case": "Severe internal political fragmentation and Israeli strikes keep Hezbollah permanently bogged down with domestic survival."
+          "why_matters": "It highlights the fragility of high-beta tech-enabled real estate firms facing structural interest rate pressures.",
+          "bull_case": "A sudden drop in mortgage rates could spark a housing market recovery, forcing heavily shorted stocks like OPEN into a massive short squeeze.",
+          "bear_case": "Ongoing cash burn and sluggish home-flipping margins could force dilutive capital raises or risk a delisting spiral for Opendoor."
         },
         "zh": {
-          "title": "真主党内斗削弱对以打击预期",
-          "summary": "随着2026年12月26日真主党与黎巴嫩政府在贝鲁特机场附近爆发激烈内部冲突，市场概率大幅下跌至12%。尽管以色列在贝卡地区发动空袭，但这场国内政治危机暂时转移了真主党对以色列的跨境敌对焦点。",
+          "title": "现金流压力拖累Open暴跌",
+          "summary": "由于持续的现金流压力和房地产逆风，Opendoor的胜率暴跌35.5%至14%。尽管随大盘反弹曾盘中大涨近8%至1.205美元，但投资者信心依然严重受挫。",
           "drivers": [
-            "12月21日至26日真主党在贝鲁特机场卷入黎国内权力争夺",
-            "12月26国内冲突期间以军打死多名真主党高级成员",
-            "以军北方司令部报告真主党重建实力，促使局势转向本土防范"
+            "严峻的现金流与流动性压力持续拖累估值",
+            "美国房市面临持续的宏观经济逆风",
+            "盘中8%的短暂反弹未能扭转整体跌势"
           ],
-          "why_matters": "真主党深陷内乱改变了地缘政治风险矩阵，短期内降低了其对以色列发动多线战争的可能性。",
-          "bull_case": "真主党迅速巩固黎巴嫩国内控制权，并重新转向对以色列的外部军事打击。",
-          "bear_case": "严重的内部政治分裂与以色列的持续打击，使真主党长期疲于应对国内生存危机。"
+          "why_matters": "这凸显了高贝塔科技房地产公司在结构性高利率压力下的脆弱性。",
+          "bull_case": "抵押贷款利率骤降可能引发房市复苏，并推动OPEN等被严重做空的股票大幅逼空。",
+          "bear_case": "持续的现金消耗和疲软的房屋倒卖利润可能迫使公司进行稀释性融资，甚至面临退市风险。"
         }
       },
       "news": [
         {
-          "title": "Hezbollah targets Israel by 31 December: probably not | Eroteme",
-          "url": "https://www.eroteme.ai/predictions/world/hezbollah-target-israel-by-december-31-2026"
+          "title": "Opendoor (OPEN) Up or Down on December 28?",
+          "url": "https://polymarkets.co.il/en/market/open-up-or-down-on-december-28-2026"
         },
         {
-          "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah - The Hindu",
-          "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece"
+          "title": "Opendoor (OPEN) closes week of Nov 2 at ___? (Resolved)",
+          "url": "https://polymarkets.co.il/en/market/open-week-november-6-2026"
         },
         {
-          "title": "Hezbollah - Daily Journal",
-          "url": "https://dailyjournal.news/topics/hezbollah"
+          "title": "Will Opendoor Technologies Inc. (OPEN) hit (LOW) $0.25 Week of December 28 2026? | PolyScan",
+          "url": "https://polyscan.dev/m/will-open-dip-to-0-25-by-december-28-2026"
         }
       ]
     },
     {
       "market": {
-        "id": "7589013",
-        "question": "Will Syria join the Abraham Accords before 2028?",
-        "probability": 0.27,
-        "change_24h": 0.195,
-        "volume_24h": 1201.04,
-        "score": 198.08,
-        "url": "https://polymarket.com/event/will-syria-join-the-abraham-accords-before-2028"
+        "id": "8022956",
+        "question": "NVIDIA (NVDA) Up or Down on December 28?",
+        "probability": 0.085,
+        "change_24h": -0.31,
+        "volume_24h": 6141.35,
+        "score": 313.79,
+        "url": "https://polymarket.com/event/nvda-up-or-down-on-december-28-2026"
       },
       "insight": {
-        "category": "other",
+        "category": "business",
         "en": {
-          "title": "Syrian Accord Odds Surge on Trump Diplomacy",
-          "summary": "The probability of Syria joining the Abraham Accords before 2028 jumped 19.5% to 27%. This movement was driven by reports of potential Israeli land concessions regarding Mount Hermon and high-level diplomatic discussions involving Trump and Gadi Eisenkot.",
+          "title": "NVDA December 28 Up/Down Analysis",
+          "summary": "Nvidia closed at $141.83 on December 24 ahead of the holiday break, leaving markets to reopen on December 28. The 31% drop in probability reflects heavy profit-taking and looming year-end portfolio rebalancing concerns.",
           "drivers": [
-            "Speculation over Israel returning Mount Hermon summit to Syria",
-            "Gadi Eisenkot and Trump discussing Middle East normalization strategy",
-            "Post-Assad regime shift opening new diplomatic pathways"
+            "Christmas Eve half-day close at $141.83",
+            "Impending January 1 Chip Bill deadline",
+            "Heavy customer concentration risks highlighted"
           ],
-          "why_matters": "A normalization deal between Israel and post-Assad Syria would fundamentally reshape Middle Eastern geopolitics and security architecture.",
-          "bull_case": "Trump and Israeli officials actively leverage territorial concessions like Mount Hermon to secure a historic normalization pact with post-Assad Syria.",
-          "bear_case": "Deep-seated security demands and hardline domestic opposition prevent Israel and Syria from finalizing a formal peace agreement."
+          "why_matters": "Short-term prediction markets highlight immediate institutional liquidity shifts and year-end positioning in mega-cap AI leaders.",
+          "bull_case": "A strong post-holiday reopening rally driven by dip-buyers and retail momentum pushes the stock above the December 24 close.",
+          "bear_case": "Year-end tax-loss harvesting and institutional de-risking extend downward pressure through the final trading sessions."
         },
         "zh": {
-          "title": "叙利亚加入亚伯拉罕协议概率飙升",
-          "summary": "叙利亚在2028年前加入亚伯拉罕协议的概率飙升19.5%至27%。这一变动主要由关于以色列可能归还黑门山顶的报道，以及特朗普与加迪·埃森科特之间的高层外交讨论所推动。",
+          "title": "英伟达12月28日走势分析",
+          "summary": "英伟达在圣诞前夕半日市收报141.83美元，市场将于12月28日重新开盘。概率暴跌31%反映出强烈的获利回吐情绪以及年底投资组合再平衡的担忧。",
           "drivers": [
-            "以色列可能将黑门山顶归还叙利亚的传闻",
-            "加迪·埃森科特与特朗普讨论中东关系正常化",
-            "阿萨德政权倒台后开启了新的外交破局可能"
+            "平安夜半日市收盘报141.83美元",
+            "1月1日芯片法案截止日期临近",
+            "市场对客户高度集中的风险隐忧"
           ],
-          "why_matters": "以色列与后阿萨德时代叙利亚达成关系正常化协议，将从根本上重塑中东地缘政治与安全格局。",
-          "bull_case": "特朗普与以色列官员积极利用黑门山等领土妥协，争取与后阿萨德叙利亚达成历史性正常化协议。",
-          "bear_case": "严苛的安全先决条件和强硬的国内反对阻碍了以色列和叙利亚最终敲定正式和平协议。"
+          "why_matters": "短期预测市场凸显了巨头AI股票在年末之际的机构流动性变化与仓位调整。",
+          "bull_case": "抄底资金与散户情绪推动假期后开盘强劲反弹，收盘价超越12月24日。",
+          "bear_case": "年底税收抛售与机构持续去风险化，导致最后几个交易日继续承压下行。"
         }
       },
       "news": [
         {
-          "title": "مسؤولون إسرائيليون: الترتيب الأمني شرط أولي لأي اتفاق مع سوريا.. وإيزنكوت يمنح حماس فرصة لنزع سلاحها - RT Arabic",
-          "url": "https://rtarabic.com/world/1867001-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%88%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%B4%D8%B1%D8%B7-%D8%A3%D9%88%D9%84%D9%8A-%D9%84%D8%A3%D9%8A-%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D9%85%D8%B9-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D8%A5%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D9%85%D9%86%D8%AD-%D9%81%D8%B1%D8%B5%D8%A9-%D9%84%D9%86%D8%B2%D8%B9-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AD%D9%85%D8%A7%D8%B3"
+          "title": "NVIDIA (NVDA) Up or Down on December 28?",
+          "url": "https://polymarkets.co.il/en/market/nvda-up-or-down-on-december-28-2026"
         },
         {
-          "title": "If Eisenkot wants to win over Trump, he should start with Syria",
-          "url": "https://www.yahoo.com/news/politics/articles/eisenkot-wants-win-over-trump-050503557.html"
+          "title": "Nvidia Stock $141.83: Chip Bill Deadline Falls on 1 January",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134"
         },
         {
-          "title": "Is Israel about to give Mt. Hermon summit back to Syria to expand the Abraham Accords? | All Israel News",
-          "url": "https://allisraelnews.com/is-israel-about-to-give-mt-hermon-summit-back-to-syria-to-expand-the-abraham-accords"
+          "title": "Nvidia (NVDA) Sells $1 Billion a Day to Just 15 Customers - FourWeekMBA",
+          "url": "https://fourweekmba.com/nvidia-nvda-15-customers-share-of-sales"
         }
       ]
     },
     {
       "market": {
-        "id": "7985638",
-        "question": "Will the price of Bitcoin be above $50,000 on December 29?",
-        "probability": 0.185,
-        "change_24h": -0.185,
-        "volume_24h": 19716.15,
-        "score": 189.29,
-        "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-29-2026"
-      },
-      "insight": {
-        "category": "crypto",
-        "en": {
-          "title": "Bitcoin Price Pressure Drives 18% Probability",
-          "summary": "Bitcoin sits under intense downward pressure, with the 46,000-48,000 range leading Polymarket at 18%. This sell-off was accelerated by KBW flagging severe AI hacking risks following a 48% market fall.",
-          "drivers": [
-            "KBW flags severe AI hacking risks for crypto",
-            "Broad market sell-off drives 48% price fall",
-            "Polymarket shows 46K-48K leading at 18%"
-          ],
-          "why_matters": "The intersection of cybersecurity threats from artificial intelligence and crypto asset stability highlights new systemic vulnerabilities in digital finance.",
-          "bull_case": "A sudden liquidity influx or cooling cybersecurity concerns could rapidly push Bitcoin back above the $50,000 threshold.",
-          "bear_case": "Continued panic over KBW's AI hacking warnings and persistent downward momentum will keep prices trapped below $50,000."
-        },
-        "zh": {
-          "title": "比特币下行压力致概率跌至18%",
-          "summary": "比特币持续面临下行压力，Polymarket上4.6万至4.8万美元区间以18%领跑。KBW警示AI黑客风险及市场48%的大跌加速了这一颓势。",
-          "drivers": [
-            "KBW警告加密货币面临严峻AI黑客风险",
-            "广泛的市场抛售导致价格暴跌48%",
-            "Polymarket显示4.6万至4.8万区间领跑"
-          ],
-          "why_matters": "人工智能引发的网络安全威胁与加密资产稳定性的交织，凸显了数字金融中新的系统性脆弱性。",
-          "bull_case": "流动性突然涌入或网络安全担忧缓解，可能迅速将比特币推回5万美元上方。",
-          "bear_case": "对KBW AI黑客警告的持续恐慌和持久的下行势头将使价格继续受困于5万美元以下。"
-        }
-      },
-      "news": [
-        {
-          "title": "Bitcoin Price on December 29? Odds | Lines.com",
-          "url": "https://www.lines.com/prediction-markets/crypto/bitcoin/bitcoin-price-on-december-29-2026"
-        },
-        {
-          "title": "Bitcoin Price Under Pressure as KBW Flags AI Hacking Risk",
-          "url": "https://cryptodaily.co.uk/2026/12/bitcoin-price-stays-under-pressure-as-kbw-flags-ai-hacking-risk-after-48-fall"
-        },
-        {
-          "title": "Chances de Bitcoin price on December 29? | DexTrading",
-          "url": "https://dextrading.com/pt/predictions/bitcoin-price-on-december-29-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7580708",
-        "question": "Will Bitcoin reach $52,500 in December?",
-        "probability": 0.165,
-        "change_24h": -0.18,
-        "volume_24h": 66753.13,
-        "score": 184.82,
-        "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026"
+        "id": "8013842",
+        "question": "Will Ethereum dip to $1,500 in December?",
+        "probability": 0.595,
+        "change_24h": 0.3,
+        "volume_24h": 18993.42,
+        "score": 304.28,
+        "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23"
       },
       "insight": {
         "category": "crypto",
         "en": {
-          "title": "Bitcoin Fails to Hold $50K",
-          "summary": "Bitcoin's probability of reaching $52,500 in December crashed to 16% after dropping 18% in 24 hours. The downward spiral was triggered when Bitcoin hit $49,600 and subsequently faded, causing the broader market odds for the $50K threshold to plunge below 50%.",
+          "title": "Ethereum Drops as Fed Hike Odds Rise",
+          "summary": "Ethereum faces heightened downside pressure following Polymarket data showing an 85% probability of a December Federal Reserve rate hike. This macroeconomic shift, combined with institutional liquidations like BitMine hitting its 5% ETH target, has triggered a 30% surge in the probability of ETH hitting $1,500.",
           "drivers": [
-            "Bitcoin failed to sustain momentum after peaking near $49,600",
-            "Odds for crossing the $50,000 threshold dropped from 74% to 49.5%",
-            "Broad 24-hour liquidation wave dragged the December high contract down by 18%"
+            "Polymarket prices an 85% chance of a December Fed hike",
+            "BitMine hits its 5% ETH target, altering institutional flow",
+            "December price ladder data shows heavy downside positioning"
           ],
-          "why_matters": "This steep drop demonstrates fragile upside momentum and psychological resistance near the $50,000 level.",
-          "bull_case": "A rapid macroeconomic liquidity injection could spark a short squeeze back toward $52,500.",
-          "bear_case": "Failure to hold $49K signals exhaustion among buyers, paving the way for a deeper correction."
+          "why_matters": "Macroeconomic tightening heavily pressures altcoins, demonstrating how traditional monetary policy directly dictates digital asset price floors.",
+          "bull_case": "Institutional accumulation accelerates past the BitMine milestone, absorbing macro sell pressure and defending key psychological support levels.",
+          "bear_case": "Aggressive Federal Reserve rate hikes trigger broader market liquidations, pushing ETH rapidly down toward the $1,500 strike."
         },
         "zh": {
-          "title": "比特币未能守住5万美元",
-          "summary": "在24小时内暴跌18%后，比特币在12月触及52,500美元的概率骤降至16%。这一跌势由比特币冲高至49,600美元后回落所引发，导致市场对5万美元关点的预期从74%跌破50%。",
+          "title": "美联储加息预期推升以太坊下跌概率",
+          "summary": "随着Polymarket数据显示12月美联储加息概率高达85%，以太坊面临的下行压力显著增加。宏观紧缩预期加上BitMine达成5% ETH目标引发的机构仓位调整，推动ETH跌至1500美元的概率在24小时内大涨30%。",
           "drivers": [
-            "比特币在逼近49,600美元后未能持续上涨",
-            "突破5万美元关口的概率从74%暴跌至49.5%",
-            "24小时内的大范围抛压拖累12月合约大跌18%"
+            "Polymarket显示12月美联储加息概率达85%",
+            "BitMine达成5% ETH目标引发机构仓位变动",
+            "12月价格阶梯数据反映出强烈的看空押注"
           ],
-          "why_matters": "这次急跌凸显了上方动能的脆弱性以及5万美元附近的强烈心理阻力。",
-          "bull_case": "宏观流动性的迅速注入可能引发空头回补，推动价格重返52,500美元。",
-          "bear_case": "未能守住49,000美元表明买盘力量耗尽，预示着更深的调整即将到来。"
+          "why_matters": "宏观货币政策的收紧对山寨币造成沉重打击，凸显出传统利率决议对数字资产价格底线的直接支配作用。",
+          "bull_case": "机构增持力度超越BitMine里程碑带来的抛压，成功守住关键心理支撑位。",
+          "bear_case": "美联储激进加息引发全面市场清算，导致以太坊迅速跌向1500美元的目标位。"
         }
       },
       "news": [
         {
-          "title": "Polymarket Odds Today: Bitcoin, Ether, NBA Christmas Day",
-          "url": "https://rg.org/news/prediction-markets/polymarket-daily-bitcoin-ether-nba-christmas-december-25-2026"
+          "title": "What price will Ethereum hit in December?",
+          "url": "https://polymarkets.co.il/en/market/what-price-will-ethereum-hit-in-december-2026"
         },
         {
-          "title": "Bitcoin Price Hits $49.6K, Then Fades as $50K Odds Slip Below 50%",
-          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50"
+          "title": "What Price Will Ethereum Hit on December 26? Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/crypto/ethereum/what-price-will-ethereum-hit-on-december-26-2026"
         },
         {
-          "title": "Will Bitcoin reach $52,500 in December? Polymarket Odds | Kellian",
-          "url": "https://kellian.app/market/base/will-bitcoin-reach-52-500-in-december-0x1b1285a576e13172f5415ced26fdcef830ac3ff0"
+          "title": "Will Ethereum dip to $1,500 in December? | Kellian",
+          "url": "https://kellian.app/market/base/will-ethereum-dip-to-1-500-in-december-0x7c90b772daa0318ed3929abb9881e8ad41a3dddb"
         }
       ]
     },
@@ -578,37 +658,37 @@
       "market": {
         "id": "7506658",
         "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
-        "probability": 0.34,
-        "change_24h": 0.15,
-        "volume_24h": 110115.61,
-        "score": 155.04,
+        "probability": 0.016,
+        "change_24h": -0.274,
+        "volume_24h": 232412.5,
+        "score": 279.37,
         "url": "https://polymarket.com/event/will-sheikh-hasina-return-to-bangladesh-by-december-31"
       },
       "insight": {
         "category": "politics",
         "en": {
-          "title": "Hasina Return Odds Surge on December Dates",
-          "summary": "Sheikh Hasina's probability of returning to Bangladesh rose 15% after the Awami League announced a planned December 25-28 land crossing. Multiple reports indicate she has relocated to Kolkata, narrowing her timeline for a dramatic political comeback.",
+          "title": "Hasina Bangladesh Return Rumors Spark Volatility",
+          "summary": "Sheikh Hasina's supporters circulated unverified claims regarding a late December return from India, while border security forces and officials dismissed the rumors. This drove a sharp 27.4% drop in the market probability as official confirmation remained absent.",
           "drivers": [
-            "Awami League announced return window between December 25-28",
-            "Unconfirmed reports place Sheikh Hasina in Kolkata",
-            "Supporters urged to unite ahead of planned land crossing"
+            "Awami League unverified claims of December return dates",
+            "BSF and Indian authorities silent on Hasina's travel",
+            "Bangladesh officials openly mocking the delayed schedule"
           ],
-          "why_matters": "Her return would drastically destabilize Bangladesh's interim government and test the security apparatus established after her August ouster.",
-          "bull_case": "Awami League's confirmed timeline and proximity in Kolkata make a December land crossing increasingly likely.",
-          "bear_case": "Lack of official New Delhi confirmation and intense security opposition in Bangladesh could abort the return."
+          "why_matters": "Her return would drastically destabilize the current interim government in Dhaka and trigger massive political unrest.",
+          "bull_case": "If Hasina physically crosses the land border before December 31, the contract value surges despite current skepticism.",
+          "bear_case": "Intense security crackdowns and total lack of official confirmation from New Delhi ensure she remains exiled."
         },
         "zh": {
-          "title": "哈西娜回国概率大幅飙升",
-          "summary": "在人民联盟宣布计划于12月25日至28日经陆路回国后，谢赫·哈西娜返回孟加拉国的概率上升了15%。多方报道显示她已抵达加尔各答，进一步缩小了其政治复出的时间窗口。",
+          "title": "哈西娜回国传闻引发市场暴跌",
+          "summary": "人民联盟散布关于哈西娜将于12月下旬从印度回国的未经证实的消息，而边境安全部队和官员则对这些传言予以驳斥。由于缺乏官方证实，市场概率大幅下跌了27.4%。",
           "drivers": [
-            "人民联盟公布12月25至28日回国时间表",
-            "未经证实的消息称哈西娜已抵达加尔各答",
-            "号召支持者为即将到来的陆路入境做准备"
+            "人民联盟宣称12月回国的未经证实消息",
+            "印度边境安全部队对哈西娜行踪保持沉默",
+            "孟加拉国官员公开嘲讽一再推迟的行程"
           ],
-          "why_matters": "她的回国将对孟加拉国现任临时政府构成严峻考验，并引发新一轮政治动荡。",
-          "bull_case": "人民联盟确定的具体时间表以及哈西娜现身加尔各答，使12月底入境成为现实。",
-          "bear_case": "新德里官方尚未证实其行踪，且孟加拉国国内安全反对势力强大，可能导致行程再次搁浅。"
+          "why_matters": "她的回国将彻底动荡达卡现有的临时政府，并引发大规模政治动荡。",
+          "bull_case": "如果哈西娜在12月31日之前实体跨越陆地边界，当前极低的概率将瞬间飙升。",
+          "bear_case": "严密的边境安保以及新德里方面缺乏官方确认，确保她将继续流亡印度。"
         }
       },
       "news": [
@@ -628,729 +708,417 @@
     },
     {
       "market": {
-        "id": "7362375",
-        "question": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
-        "probability": 0.255,
-        "change_24h": 0.11,
-        "volume_24h": 37132.31,
-        "score": 114.57,
-        "url": "https://polymarket.com/event/h200-average-rental-price-in-january-2027-above-5pt50"
-      },
-      "insight": {
-        "category": "ai_tech",
-        "en": {
-          "title": "Ornn H200 Rental Surge",
-          "summary": "The prediction market for January 2027 Ornn H200 rental prices jumped 11% to 26% probability. This upward momentum was fueled by heavy trading volume—including millions traded on Polymarket—and shifting rate expectations reflected across DexTrading and PricedNews data.",
-          "drivers": [
-            "Over $2.8M to $3.0M traded on Polymarket and DexTrading",
-            "Short-term December 2026 pricing benchmarks shifting trader confidence",
-            "Aggressive whale wallet positioning driving recent probability spikes"
-          ],
-          "why_matters": "GPU rental price prediction markets serve as a vital proxy for enterprise AI compute demand and hardware depreciation timelines.",
-          "bull_case": "Persistent enterprise AI workloads and high demand for advanced compute could push January 2027 rates above $5.50.",
-          "bear_case": "Rapid next-gen hardware releases and expanding supply will likely accelerate depreciation, dragging rental prices below $5.50."
-        },
-        "zh": {
-          "title": "Ornn H200 租金飙升",
-          "summary": "2027年1月 Ornn H200 平均租赁价格预测概率上涨11%至26%。这一上升势头主要由Polymarket上数百万美元的交易量以及DexTrading和PricedNews反映的价格预期变化所驱动。",
-          "drivers": [
-            "Polymarket和DexTrading交易额突破280至300万美元",
-            "2026年12月短线基准价变动影响交易员信心",
-            "大户钱包激进建仓推高短期概率"
-          ],
-          "why_matters": "GPU租赁价格预测市场是评估企业级AI算力需求和硬件折旧周期的关键风向标。",
-          "bull_case": "持续的企业AI负载与高端算力强劲需求可能将2027年1月租金推高至5.50美元以上。",
-          "bear_case": "次世代硬件的快速迭代和供给增加将加速折旧，导致租赁价格跌破5.50美元。"
-        }
-      },
-      "news": [
-        {
-          "title": "H200 average rental price in January 2027? Odds | DexTrading",
-          "url": "https://dextrading.com/predictions/h200-average-rental-price-in-january-2027?o=7362380&s=yes"
-        },
-        {
-          "title": "December H200 GPU rental above $5.50: 5%, down from 60% | OddsQ",
-          "url": "https://oddsq.com/e/h200-gpu-rental-price-december-2026?f=f_20261226T1500_v7d_120377"
-        },
-        {
-          "title": "H200 average rental price in January 2027 Odds | PricedNews",
-          "url": "https://pricednews.com/m/h200-average-rental-price-in-january-2027"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7911547",
-        "question": "Will Canada's annual inflation increase by ≤2.2% in December?",
-        "probability": 0.475,
-        "change_24h": 0.11,
-        "volume_24h": 5170.04,
-        "score": 113.71,
-        "url": "https://polymarket.com/event/will-canadas-annual-inflation-increase-by-2pt2-in-december-20270118"
-      },
-      "insight": {
-        "category": "economy",
-        "en": {
-          "title": "Canada CPI Odds Surge on Gasoline Drop",
-          "summary": "Canada's December CPI prediction market probability rose 11% to 48% ahead of the January 18 release. The surge was driven by previews highlighting slower gasoline prices contributing to overall inflation cooling.",
-          "drivers": [
-            "January 18 Canada December CPI report preview",
-            "Gasoline prices showing significant deceleration",
-            "Rising expectations for inflation slowing to 2.2% or lower"
-          ],
-          "why_matters": "This data directly influences the Bank of Canada's upcoming interest rate decisions and broader macroeconomic sentiment.",
-          "bull_case": "Steep declines in global oil and retail gasoline prices will push headline inflation below the 2.2% threshold.",
-          "bear_case": "Persistently firmer core inflation rates will offset energy declines and keep the annual figure above 2.2%."
-        },
-        "zh": {
-          "title": "加拿大通胀预期因油价下跌上升",
-          "summary": "在1月18日发布加拿大12月CPI数据前，相关预测概率上升11%至48%。这一涨幅主要受汽油价格放缓将推动整体通胀降温的预测报告驱动。",
-          "drivers": [
-            "1月18日加拿大12月CPI报告前瞻发布",
-            "零售汽油价格显示出明显的放缓趋势",
-            "通胀率回落至2.2%及以下的预期升温"
-          ],
-          "why_matters": "该数据将直接影响加拿大央行接下来的利率决策及整体宏观经济走向。",
-          "bull_case": "全球油价和零售汽油的大幅下跌将把整体通胀拉低至2.2%的阈值以下。",
-          "bear_case": "持续坚挺的核心通胀率将抵消能源价格下跌的影响，使年率保持在2.2%以上。"
-        }
-      },
-      "news": [
-        {
-          "title": "Preview: Due January 18 - Canada December CPI - Slower on ga",
-          "url": "https://continuumeconomics.com/a/bd4810de/preview-due-january-18-canada-december-cpi-slower-on-gasoline-but-with-core-rates-on-balance-firmer"
-        },
-        {
-          "title": "Prediction Markets Arbitrage & Macro Odds | CondorEdge",
-          "url": "https://condoredge.com/prediction-markets"
-        },
-        {
-          "title": "December Inflation China - Annual | The Polymarket Guide",
-          "url": "https://polymarkets.co.il/en/market/december-inflation-china-annual-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7359095",
-        "question": "Will Broadcom (AVGO) get a credit rating downgrade before 2028?",
-        "probability": 0.295,
-        "change_24h": 0.1,
-        "volume_24h": 4138.02,
-        "score": 103.62,
-        "url": "https://polymarket.com/event/will-broadcom-get-a-credit-rating-downgrade-before-2028"
+        "id": "8022943",
+        "question": "Microsoft (MSFT) Up or Down on December 28?",
+        "probability": 0.155,
+        "change_24h": -0.27,
+        "volume_24h": 1410.54,
+        "score": 273.15,
+        "url": "https://polymarket.com/event/msft-up-or-down-on-december-28-2026"
       },
       "insight": {
         "category": "business",
         "en": {
-          "title": "Broadcom Downgrade Risk Rises",
-          "summary": "Broadcom's credit downgrade probability climbed 10% to 30% following cautious analyst coverage on fiscal 2027 AI revenue visibility. Reports from UCapital News and Seeking Alpha highlighted lingering uncertainties regarding long-term AI infrastructure spending.",
+          "title": "MSFT Drops Amid Tech Sector Headwinds",
+          "summary": "Microsoft's stock has faced a sharp correction following a 10.3% fourth-quarter drop and macroeconomic pressures. Recent premarket gains of 0.9% failed to offset the broader downward momentum leading into the December 28 session.",
           "drivers": [
-            "UCapital News downgraded AVGO to Hold",
-            "Uncertainty around fiscal 2027 AI outlook",
-            "Rising sector-wide debt and capex scrutiny"
+            "Q4 stock drop of 10.3% leading into week",
+            "Macro pressure from 10-year Treasury yield at 5.03%",
+            "Broad tech sector rotation impacting mega-caps"
           ],
-          "why_matters": "It reflects growing credit market anxiety over the sustainability of massive AI infrastructure capital expenditures among major chipmakers.",
-          "bull_case": "Aggressive AI chip demand and debt deleveraging will preserve Broadcom's strong investment-grade credit rating.",
-          "bear_case": "Escalating AI infrastructure costs and heavy debt loads will trigger rating agency downgrades before 2028."
+          "why_matters": "Microsoft's performance heavily dictates tech sector momentum and broader market indices heading into year-end trading.",
+          "bull_case": "A rebound from support levels near $465 could trigger short-covering and push the stock upward.",
+          "bear_case": "Persistent macro headwinds and lack of fresh tech catalysts will keep the stock trending lower."
         },
         "zh": {
-          "title": "博通降级风险上升",
-          "summary": "由于分析师对2027财年AI营收可见性持谨慎态度，博通信用下调概率上升了10%至30%。UCapital News和Seeking Alpha等机构的报道凸显了市场对长期AI基础设施支出不确定性的担忧。",
+          "title": "微软股价受科技板块逆风拖累",
+          "summary": "在经历第四季度10.3%的跌幅及宏观经济压力后，微软股价遭遇剧烈修正。尽管盘前小幅反弹0.9%，但未能扭转12月28日交易周开启前的下行势头。",
           "drivers": [
-            "UCapital News将博通评级下调至持有",
-            "2027财年AI业务前景存在不确定性",
-            "行业整体债务与资本支出审查趋严"
+            "第四季度股价下跌达10.3%",
+            "10年期美债收益率维持在5.03%的宏观压力",
+            "科技巨头遭遇广泛的板块轮动压制"
           ],
-          "why_matters": "这反映出信贷市场对各大芯片制造商巨额AI基础设施资本支出可持续性的日益担忧。",
-          "bull_case": "强劲的AI芯片需求与债务去杠杆将维持博通的高投资级信用评级。",
-          "bear_case": "AI基建成本升级与沉重债务负担将在2028年前引发评级机构下调评级。"
+          "why_matters": "微软的表现直接决定了年底收官阶段科技板块的动能与大盘走势。",
+          "bull_case": "465美元附近的支撑位反弹可能引发空头回补，推动股价走高。",
+          "bear_case": "持续的宏观逆风和缺乏新的科技催化剂将使股价延续下行趋势。"
         }
       },
       "news": [
         {
-          "title": "Broadcom: downgrading to Hold until a… | UCapital News",
-          "url": "https://ucapital.com/en/news/breaking/17961177"
+          "title": "Will MSFT Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction-stocks/MSFT"
         },
         {
-          "title": "Which AI companies get a credit downgrade before 2028 odds: Oracle 67% (26 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/q/which-ai-companies-get-a-credit-downgrade-before-2028"
+          "title": "Microsoft Stock Signal & Prediction Today, Dec 24 – MSFT",
+          "url": "https://www.kumocast.io/microsoft-stock-prediction"
         },
         {
-          "title": "Erste Group Bank Upgrades Broadcom (NASDAQ:AVGO) to \"Buy\"",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-erste-group-bank-upgrades-broadcom-nasdaq-avgo-to-buy-2026-12-23"
+          "title": "Is Microsoft (NASDAQ:MSFT) Rebounding With a 0.9% Premarket Gain After a 10.3% Fourth-Quarter Drop?",
+          "url": "https://www.kalkine.com/news/general-news/is-microsoft-nasdaqmsft-rebounding-with-a-09-premarket-gain-after-a-103-fourth-quarter-drop"
         }
       ]
     },
     {
       "market": {
-        "id": "7871855",
-        "question": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
-        "probability": 0.365,
-        "change_24h": 0.1,
-        "volume_24h": 2095.99,
-        "score": 103.32,
-        "url": "https://polymarket.com/event/will-nvidia-close-above-its-jensen-return-close-by-february-26"
-      },
-      "insight": {
-        "category": "ai_tech",
-        "en": {
-          "title": "Nvidia Jensen-Return Market Surges",
-          "summary": "Nvidia's prediction market probability jumped 10% to 36% following analyst price targets reaching up to $350, highlighting strong long-term growth optimism. Continued demand for AI infrastructure and high-profile target projections by firms like Raymond James fueled this renewed buying interest.",
-          "drivers": [
-            "Raymond James analyst Simon Leopold set a $350 price target.",
-            "Extreme divergence in 2027 analyst price targets highlighting upside.",
-            "Sustained institutional confidence in AI hardware infrastructure spending."
-          ],
-          "why_matters": "This market reflects long-term conviction in Nvidia's ability to maintain its AI monopoly past short-term cyclical volatility.",
-          "bull_case": "Persistent enterprise demand for next-gen Blackwell chips will easily push Nvidia past the Jensen-return threshold.",
-          "bear_case": "Macroeconomic headwinds and potential AI infrastructure spending fatigue could stall long-term valuation gains."
-        },
-        "zh": {
-          "title": "英伟达长期目标价引发上涨",
-          "summary": "由于分析师给出高达350美元的目标价，英伟达相关预测市场概率大涨10%至36%。雷杰金融等机构的高预期以及对AI基础设施持续强劲的需求，共同推动了市场的看多情绪。",
-          "drivers": [
-            "雷杰金融分析师西蒙·利奥波德给出350美元目标价。",
-            "2027年分析师目标价分歧巨大，突显上行空间。",
-            "机构对AI硬件基础设施支出的持续信心。"
-          ],
-          "why_matters": "该市场反映了投资者对英伟达能否在短期波动后维持其AI垄断地位的长期信心。",
-          "bull_case": "企业对下一代Blackwell芯片的持续需求将轻松推动英伟达突破目标门槛。",
-          "bear_case": "宏观经济逆风和AI基础设施支出疲软可能会阻碍长期的估值增长。"
-        }
-      },
-      "news": [
-        {
-          "title": "NVIDIA (NVDA) closes week of Sep 14 at ___? (Resolved)",
-          "url": "https://polymarkets.co.il/en/market/nvda-week-september-18-2026"
-        },
-        {
-          "title": "NVIDIA (NVDA) closes week of Nov 16 at ___? (Resolved)",
-          "url": "https://polymarkets.co.il/en/market/nvda-week-november-20-2026"
-        },
-        {
-          "title": "NVDA Close vs. Pre-Jensen-Return Low | Lines.com",
-          "url": "https://www.lines.com/prediction-markets/business/how-far-below-pre-jensen-return-low-will-nvda-close-by-march-31"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7706412",
-        "question": "Will Google acquire or acquihire an AI lab before 2028?",
-        "probability": 0.315,
-        "change_24h": 0.095,
-        "volume_24h": 59683.39,
-        "score": 99.78,
-        "url": "https://polymarket.com/event/will-google-acquire-or-acquihire-an-ai-lab-before-2028"
-      },
-      "insight": {
-        "category": "ai_tech",
-        "en": {
-          "title": "Google AI Lab Acquisition Probability Jumps",
-          "summary": "Google's acquisition probability rose to 32% following a 9.5% 24-hour surge. This upward movement was catalyzed by rising market valuations for independent AI labs like Inception Labs and Reflection AI.",
-          "drivers": [
-            "Inception Labs reached a 73% acquisition probability",
-            "Reflection AI trading at 31% acquisition odds",
-            "Intensifying big tech talent and IP competition"
-          ],
-          "why_matters": "This trend highlights how legacy tech giants increasingly rely on acqui-hiring top-tier AI labs to maintain their generative model dominance.",
-          "bull_case": "Accelerating regulatory scrutiny on traditional mergers pushes Google to aggressively acquihire smaller AI research teams instead.",
-          "bear_case": "Google's heavy reliance on internal DeepMind engineering makes external lab acquisitions redundant and unnecessary."
-        },
-        "zh": {
-          "title": "谷歌收购AI实验室概率上升",
-          "summary": "在24小时内上涨9.5%后，谷歌收购AI实验室的概率升至32%。这一走势由Inception Labs和Reflection AI等独立AI实验室估值的上升所催化。",
-          "drivers": [
-            "Inception Labs收购概率升至73%",
-            "Reflection AI的收购赔率达到31%",
-            "大型科技公司对AI人才和IP的竞争加剧"
-          ],
-          "why_matters": "这一趋势突显了老牌科技巨头如何日益依赖收编顶尖AI实验室来维持其生成式模型的主导地位。",
-          "bull_case": "对传统并购日益严格的监管迫使谷歌转而积极收编小型AI研究团队。",
-          "bear_case": "谷歌对内部DeepMind工程团队的高度依赖使得外部实验室收购变得多余且不必要。"
-        }
-      },
-      "news": [
-        {
-          "title": "Which big tech companies will acquire or acquihire an AI lab before 2028? | Kellian",
-          "url": "https://kellian.app/question/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028"
-        },
-        {
-          "title": "Will Google acquire or acquihire an AI lab before 2028? · Polymarket Odds history and order books · Olverae Data",
-          "url": "https://data.olverae.org/en/markets/polymarket/will-google-acquire-or-acquihire-an-ai-lab-before-2028"
-        },
-        {
-          "title": "Which AI labs will be acquired or acquihired before 2028 odds: Inception Labs 71% (22 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/q/which-ai-labs-will-be-acquired-or-acquihired-before-2028"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7206243",
-        "question": "Will the S&P 500 close in a bear market by June 30, 2027?",
-        "probability": 0.39,
-        "change_24h": -0.095,
-        "volume_24h": 594.3,
-        "score": 97.77,
-        "url": "https://polymarket.com/event/will-the-sp-500-close-in-a-bear-market-by-june-30-2027"
-      },
-      "insight": {
-        "category": "economy",
-        "en": {
-          "title": "S&P 500 Bear Market Odds Drop",
-          "summary": "The probability of a S&P 500 bear market by June 2027 dropped 9.5% to 39%. This downward shift followed persistent optimism around AI stock performance and resilient Wall Street year-end targets.",
-          "drivers": [
-            "AI stock resilience sustaining index valuations",
-            "Wall Street 2027 year-end consensus targets remaining high",
-            "Relief over moderating Federal Reserve hiking pressure"
-          ],
-          "why_matters": "This shift reflects fading immediate panic regarding valuation bubbles, though structural risks like borrowing costs and trade tensions remain.",
-          "bull_case": "Persistent AI infrastructure spending and corporate earnings growth could push the index to record highs, avoiding any bear market.",
-          "bear_case": "High valuations combined with renewed Federal Reserve rate hikes and trade tensions could trigger a severe 2027 market crash."
-        },
-        "zh": {
-          "title": "标普500熊市概率大幅下降",
-          "summary": "标普500指数在2027年6月前进入熊市的概率下跌9.5%至39%。这一跌幅主要由于人工智能股票持续走强以及华尔街对年终目标的乐观预期缓解了恐慌情绪。",
-          "drivers": [
-            "人工智能板块表现坚挺支撑指数估值",
-            "华尔街对2027年终预测目标保持高位",
-            "美联储加息压力缓解带来的市场喘息"
-          ],
-          "why_matters": "该概率变动表明市场对估值泡沫的短期恐慌有所消退，但借贷成本与贸易紧张等结构性风险依然存在。",
-          "bull_case": "AI基建投资与企业盈利持续增长推动指数走高，彻底避开熊市风险。",
-          "bear_case": "高估值叠加美联储重启加息与贸易紧张局势，可能在2027年引发剧烈崩盘。"
-        }
-      },
-      "news": [
-        {
-          "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-p-500-end-2027-080501801.html"
-        },
-        {
-          "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It) | The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it"
-        },
-        {
-          "title": "In a Bear Market, Who Forces You to Sell? A Stress Test of the S&P 500 at 4,800 | WEEX Crypto News",
-          "url": "https://www.weex.com/news/detail/in-a-bear-market-who-forces-you-to-sell-a-stress-test-of-the-sp-500-at-4800-ax2fq54d6t7n2v666kegv9wk"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "1250465",
-        "question": "Will South African inflation be greater than 5.0% in 2026?",
-        "probability": 0.164,
-        "change_24h": 0.088,
-        "volume_24h": 1459.78,
-        "score": 91.16,
-        "url": "https://polymarket.com/event/will-south-african-inflation-be-greater-than-5pt0-in-2026"
-      },
-      "insight": {
-        "category": "economy",
-        "en": {
-          "title": "SA 2026 Inflation Odds Surge",
-          "summary": "The probability of South African inflation exceeding 5.0% in 2026 jumped by 8.8% to 16%, driven by fresh market positioning on Polymarket. Recent corporate earnings reports, such as Standard Bank Group's annual results, have refocused attention on macroeconomic stability and domestic price pressures.",
-          "drivers": [
-            "Standard Bank Group released 2025 annual results",
-            "Increased Polymarket trading volume and pricing activity",
-            "Macroeconomic reassessment of South African price pressures"
-          ],
-          "why_matters": "Inflation expectations heavily influence South Reserve Bank interest rate decisions and foreign investment flows into emerging markets.",
-          "bull_case": "Persistent structural constraints, local utility tariff hikes, and global commodity shocks could push consumer price inflation above the 5.0% threshold.",
-          "bear_case": "The South African Reserve Bank's aggressive monetary tightening and stabilizing global energy prices will likely anchor inflation well below 5.0%."
-        },
-        "zh": {
-          "title": "南非2026通胀预期飙升",
-          "summary": "南非2026年通胀率超过5.0%的概率上升8.8%至16%，主要受Polymarket上的最新市场定价驱动。标准银行集团等近期企业财报的发布，重新引发了市场对宏观经济稳定与国内价格压力的关注。",
-          "drivers": [
-            "标准银行集团发布2025年全年业绩",
-            "Polymarket交易量与定价活跃度上升",
-            "市场对南非价格压力的宏观经济重新评估"
-          ],
-          "why_matters": "通胀预期对南非储备银行的利率决策以及新兴市场的外国资本流入具有重大影响。",
-          "bull_case": "持续的结构性瓶颈、地方公用事业电水费上涨以及全球大宗商品冲击可能将通胀推高至5.0%以上。",
-          "bear_case": "南非储备银行激进的货币紧缩政策和趋于稳定的全球能源价格，有望将通胀牢牢锚定在5.0%以下。"
-        }
-      },
-      "news": [
-        {
-          "title": "South Africa Annual Inflation 2026 Odds | PricedNews",
-          "url": "https://pricednews.com/m/south-africa-annual-inflation-2026"
-        },
-        {
-          "title": "STANDARD BANK GROUP LIMITED - Standard Bank Group results for the year ended 31 December 2025 and dividend declaration – Daily Investor",
-          "url": "https://dailyinvestor.com/markets/sens/announcement/SBK/541667"
-        },
-        {
-          "title": "South Africa Annual Inflation 2026 Polymarket Odds | Kellian",
-          "url": "https://kellian.app/question/south-africa-annual-inflation-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7519803",
-        "question": "Will the Houthis successfully target shipping by December 31, 2026?",
-        "probability": 0.905,
-        "change_24h": 0.085,
-        "volume_24h": 21571.65,
-        "score": 89.33,
-        "url": "https://polymarket.com/event/will-the-houthis-successfully-target-shipping-by-december-31-2026"
-      },
-      "insight": {
-        "category": "other",
-        "en": {
-          "title": "Houthi Shipping Target Odds Jump",
-          "summary": "The probability surged 8.5% to 90% as recent Polymarket activity and renewed threats by Yemen's Houthis against Red Sea ports heightened trader anxiety. Significant capital flows, including a notable $13K 'No' position and shifting market odds between 53% and 68%, reflect intense speculation near the deadline.",
-          "drivers": [
-            "Renewed Houthi threats against Saudi Red Sea ports",
-            "Polymarket pricing volatility fluctuating between 53% and 68%",
-            "Heavy trading volume including a $13K 'No' bet"
-          ],
-          "why_matters": "This market highlights the ongoing geopolitical vulnerability of critical Red Sea maritime chokepoints and global supply chain stability.",
-          "bull_case": "Continued Houthi missile and drone capabilities ensure a near-certain successful strike before the end of December 2026.",
-          "bear_case": "Enhanced naval coalition patrols and interception rates could prevent any successful targeting prior to the December 31 deadline."
-        },
-        "zh": {
-          "title": "胡塞武装袭击船只概率飙升",
-          "summary": "由于也门胡塞武装重申对红海港口的威胁以及Polymarket上的剧烈交易，该概率在24小时内上涨8.5%至90%。接近截止日期的密集资金博弈，包括一笔1.3万美元的“否”方向押注，进一步加剧了市场波动。",
-          "drivers": [
-            "胡塞武装再度发出针对红海港口的威胁",
-            "Polymarket预测价格在53%至68%之间剧烈波动",
-            "包括1.3万美元买入“否”在内的资金博弈"
-          ],
-          "why_matters": "该预测凸显了关键红海海上通道的地缘政治脆弱性及其对全球供应链稳定的深远影响。",
-          "bull_case": "胡塞武装持续的导弹和无人机打击能力确保了2026年底前成功袭击的极高概率。",
-          "bear_case": "海上联军护航力度的增强和高拦截率可能在12月31日之前阻止任何成功袭击。"
-        }
-      },
-      "news": [
-        {
-          "title": "Houthis successfully target shipping Odds on Polymarket",
-          "url": "https://pryanik.io/en/polymarket/markets/houthis-successfully-target-shipping-byptptpt-20261201"
-        },
-        {
-          "title": "Houthis successfully target shipping Polymarket Odds",
-          "url": "https://oxygendelta.com/markets/will-the-houthis-successfully-target-shipping-by-december-31-2026"
-        },
-        {
-          "title": "Will the Houthis successfully target… — 53% | OddsShift",
-          "url": "https://oddsshift.com/radar/will-the-houthis-successfully-target-shipping-by-december-31-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7583910",
-        "question": "Will Anthropic (ANT) Q1 revenue be above $25B?",
-        "probability": 0.705,
-        "change_24h": 0.07,
-        "volume_24h": 26350.85,
-        "score": 74.42,
-        "url": "https://polymarket.com/event/will-anthropic-ant-q1-revenue-be-above-25b"
-      },
-      "insight": {
-        "category": "ai_tech",
-        "en": {
-          "title": "Anthropic Q1 Revenue Odds Rise",
-          "summary": "Anthropic's probability of exceeding $25B in Q1 revenue rose 7% to 70%. This upward movement was driven by the December 21 release of Claude Opus 5.6 and Sonnet 5.6 models on Amazon Web Services.",
-          "drivers": [
-            "Launch of Claude Opus 5.6 on AWS",
-            "Release of Sonnet 5.6 model updates",
-            "Strong historical usage-fee revenue trends"
-          ],
-          "why_matters": "This market reflects enterprise AI adoption rates and the monetization success of major foundation model updates.",
-          "bull_case": "AWS distribution of Claude Opus 5.6 and Sonnet 5.6 will rapidly accelerate enterprise usage fees in early 2027.",
-          "bear_case": "A recent holiday slowdown in enterprise adoption could constrain Q1 revenue growth below expectations."
-        },
-        "zh": {
-          "title": "Anthropic一季度营收预期上升",
-          "summary": "Anthropic Q1营收超250亿美元的概率上升7%至70%。这一走势主要受到12月21日亚马逊云科技（AWS）上线Claude Opus 5.6和Sonnet 5.6模型的推动。",
-          "drivers": [
-            "AWS上线Claude Opus 5.6模型",
-            "Sonnet 5.6模型版本更新发布",
-            "前三季度使用费收入强劲增长"
-          ],
-          "why_matters": "该预测市场反映了企业级AI采纳速度及大模型更新的商业化变现能力。",
-          "bull_case": "AWS对Claude Opus 5.6和Sonnet 5.6的分发将迅速推高2027年初的企业使用费。",
-          "bear_case": "近期企业级应用遭遇节假日采用放缓，可能导致一季度营收增长不及预期。"
-        }
-      },
-      "news": [
-        {
-          "title": "Will Anthropic (ANT) Q1 revenue be above __? Odds | DexTrading",
-          "url": "https://dextrading.com/predictions/will-anthropic-ant-q1-revenue-be-above?o=7867364&s=no"
-        },
-        {
-          "title": "Will Anthropic (ANT) Q1 revenue be above $25B? | Kellian",
-          "url": "https://kellian.app/market/base/will-anthropic-ant-q1-revenue-be-above-25b-0x192eef23df5a9129c8c0ad4d3990d8e5c4dcc71d"
-        },
-        {
-          "title": "Anthropic Faces Christmas Slump in Race to $22 Billion Revenue Quarter - Anthropic (NASDAQ:ANT) - Benzinga",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64427970/anthropic-christmas-revenue-forecast?nid=64431941"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "7560183",
-        "question": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-        "probability": 0.53,
-        "change_24h": 0.07,
-        "volume_24h": 24152.95,
-        "score": 74.38,
-        "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
+        "id": "7880258",
+        "question": "Will Israel pass a two-or-more-year national budget by May 9, 2027?",
+        "probability": 0.77,
+        "change_24h": 0.245,
+        "volume_24h": 2272.43,
+        "score": 248.36,
+        "url": "https://polymarket.com/event/will-israel-pass-a-two-plus-year-national-budget-by-may-9-2027"
       },
       "insight": {
         "category": "politics",
         "en": {
-          "title": "Hegseth Defense Secretary Tenure Uncertain",
-          "summary": "Pete Hegseth's probability of leaving office by June 2027 rose 7% to 53% amid heavy cabinet turnover speculation. Prediction markets have increasingly priced in instability across high-profile administration appointments including State and Commerce.",
+          "title": "Israel 2027 Budget Odds Surge",
+          "summary": "Israel's probability of passing a multi-year budget jumped 24.5% to 77% following reports analyzing Prime Minister Eisenkot's coalition stability and fiscal planning. The debate centers on accommodating a massive NIS 185 billion defense allocation alongside Bank of Israel warnings.",
           "drivers": [
-            "Broad prediction market volatility hitting multiple cabinet secretary slots",
-            "Intensifying media scrutiny over administration longevity and policy direction",
-            "Speculation regarding Pete Hegseth's long-term political viability"
+            "Eisenkot government's coalition survival outlook improved",
+            "Knesset faces strict May 9 budget deadline pressure",
+            "Debate over NIS 185 billion defense spending"
           ],
-          "why_matters": "Cabinet stability is a key indicator of executive branch execution and directly impacts defense policy consistency.",
-          "bull_case": "High Cabinet turnover pressure and intense political scrutiny make early departure likely before mid-2027.",
-          "bear_case": "Strong executive backing and lack of direct policy failures could secure his tenure through the deadline."
+          "why_matters": "Demonstrates how political survival forecasts directly correlate with Israel's fiscal policy execution amid wartime financial pressures.",
+          "bull_case": "Strong legislative discipline and defense spending pressures will force Eisenkot's coalition to pass the multi-year budget by May 2027.",
+          "bear_case": "Severe political fragmentation and Finance Ministry weakness could trigger automatic Knesset dissolution before the budget passes."
         },
         "zh": {
-          "title": "赫格塞斯防长职位存变数",
-          "summary": "在内阁人事变动预期的推动下，皮特·赫格塞斯在2027年6月前离职的概率上升了7%至53%。预测市场对包括国务卿和商务部长在内的高层任命稳定性进行了重新定价。",
+          "title": "以色列2027年预算概率飙升",
+          "summary": "随着分析埃森科特总理联合政府稳定性及财政规划的报告出炉，以色列通过多年度预算的概率飙升24.5%至77%。财政争端核心在于平衡高达1,850亿新谢克尔的国防拨款与以色列银行的财政警告。",
           "drivers": [
-            "预测市场对多个内阁席位的波动率上升",
-            "媒体对行政当局人事稳定性的审查加剧",
-            "市场对皮特·赫格塞斯长期政治生存能力的猜测"
+            "埃森科特政府执政联盟生存前景改善",
+            "国会面临5月9日严格预算截止期限",
+            "围绕1,850亿新谢克尔国防开支的辩论"
           ],
-          "why_matters": "内阁稳定性是行政部门执行力的关键指标，直接影响国防政策的连续性。",
-          "bull_case": "内阁高频更迭的压力与密集的政治审视，使其在2027年中期前离职的概率极高。",
-          "bear_case": "强有力的行政支持和缺乏直接政策失误可能使其任期稳固至截止日期。"
+          "why_matters": "这表明在战时财政压力下，政治稳定预期直接决定了以色列财政政策的执行成败。",
+          "bull_case": "严格的立法纪律与国防开支压力将迫使埃森科特联盟在2027年5月前通过预算。",
+          "bear_case": "严重的政治分裂与财政部弱势可能在预算通过前引发议会强行解散。"
         }
       },
       "news": [
         {
-          "title": "Pete Hegseth out as Secretary of Defense? Odds by Date | PricedNews",
-          "url": "https://pricednews.com/m/pete-hegseth-out-as-secretary-of-defense-by-december-31"
+          "title": "Will Israel's Eisenkot government survive 2027 without a new election?",
+          "url": "https://future.olliairola.com/israel-eisenkot-government-collapse-2027"
         },
         {
-          "title": "Marco Rubio out as Secretary of State by...? Odds | DexTrading",
-          "url": "https://dextrading.com/predictions/marco-rubio-out-as-secretary-of-state-byptptpt"
+          "title": "Will Israel pass its 2027 budget by end of June 2027? — LLM Odds",
+          "url": "https://llmodds.com/market/israel-2027-budget-passes-by-jun-30-2027"
         },
         {
-          "title": "Howard Lutnick out as Secretary of Commerce by...? Odds",
-          "url": "https://dextrading.com/predictions/howard-lutnick-out-as-secretary-of-commerce-by-december-31"
+          "title": "Eisenkot's 54-seat government faces a May 9 test",
+          "url": "https://polymarkets.co.il/en/news/eisenkot-minority-government-budget-may-9-polymarket"
         }
       ]
     },
     {
       "market": {
-        "id": "7278029",
-        "question": "Will the average Ornn H100 rental price in March 2027 be above $2.40?",
-        "probability": 0.655,
-        "change_24h": -0.07,
-        "volume_24h": 21414.76,
-        "score": 74.33,
-        "url": "https://polymarket.com/event/h100-average-rental-price-in-march-2027-above-2pt40"
-      },
-      "insight": {
-        "category": "ai_tech",
-        "en": {
-          "title": "H100 Rental Market Drops 7%",
-          "summary": "The probability of Ornn H100 rental prices exceeding $2.40 in March 2027 fell by 7.0% to 66%. This downward movement followed recent AI reading reports showing Ornn-linked H100 rates hovering around $2.58 to $2.00, prompting a large $12K 'Yes' trade on Polymarket despite the softening trend.",
-          "drivers": [
-            "Ornn-linked H100 readings hovered near $2.58",
-            "A trader placed an $11,863 'Yes' bet at 66% odds",
-            "Broader multi-tier strike price assessments on Polymarket"
-          ],
-          "why_matters": "GPU rental prices are a key proxy for enterprise AI compute demand and infrastructure monetization over multi-year horizons.",
-          "bull_case": "Persistent enterprise demand for AI training will keep GPU rental rates elevated above $2.40 through 2027.",
-          "bear_case": "Rapid hardware depreciation and next-gen chip releases will push H100 rental prices down below $2.40."
-        },
-        "zh": {
-          "title": "H100租赁价格概率下降",
-          "summary": "Ornn H100在2027年3月平均租赁价格超过$2.40的概率下跌了7.0%至66%。这一波动源于最新的Ornn关联H100读数维持在$2.58至$2.00区间，尽管走势疲软，但仍有交易员在Polymarket上进行了近1.2万美元的“买多”押注。",
-          "drivers": [
-            "Ornn关联的H100读数在$2.58左右震荡",
-            "交易员在66%赔率下买入11,863美元的Yes份额",
-            "Polymarket上多档执行价的公开预测博弈"
-          ],
-          "why_matters": "GPU租赁价格是衡量企业级AI计算需求和长期基础设施变现能力的核心指标。",
-          "bull_case": "企业对AI训练的持续强劲需求将使2027年GPU租赁价格保持在$2.40以上。",
-          "bear_case": "硬件快速折旧以及下一代芯片的大规模交付将导致H100租赁价格跌破$2.40。"
-        }
-      },
-      "news": [
-        {
-          "title": "A trader just placed a $12K bet on H100 rental prices topping $2.40 in March 2027 | Quiver Quantitative",
-          "url": "https://www.quiverquant.com/news/A+trader+just+placed+a+%2412K+bet+on+H100+rental+prices+topping+%242.40+in+March+2027"
-        },
-        {
-          "title": "Will the average Ornn H100 rental price in March 2027 be above $2.40? | Kellian",
-          "url": "https://kellian.app/market/base/will-the-average-ornn-h100-rental-price-in-march-2027-be-0x1f6807d95e0348c816c3e94e39fcc7f95aabf7ea"
-        },
-        {
-          "title": "Will the average Ornn H100 rental price in March 2027 be above $1.60? | Kellian",
-          "url": "https://kellian.app/market/base/will-the-average-ornn-h100-rental-price-in-march-2027-be-0x416f98e7365a8c1edd862a90ad032aa65bd0abde"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "8030092",
-        "question": "Will China's monthly inflation increase by 0.0% in December?",
-        "probability": 0.26,
-        "change_24h": -0.07,
-        "volume_24h": 4094.23,
-        "score": 73.61,
-        "url": "https://polymarket.com/event/will-chinas-monthly-inflation-increase-by-0pt0-in-december-2026"
-      },
-      "insight": {
-        "category": "economy",
-        "en": {
-          "title": "China December CPI At 0.0% Drops",
-          "summary": "The probability of China's monthly inflation remaining at 0.0% for December dropped 7% to 26% amid new National Bureau of Statistics reporting. Traders are repricing risk following recent consumer price index data pointing away from flat readings.",
-          "drivers": [
-            "National Bureau of Statistics CPI reports",
-            "Traders shifting away from flat 0.0% bets",
-            "Recent consumer price index variations"
-          ],
-          "why_matters": "China's inflation trajectory directly impacts global commodity demand and monetary policy decisions by the People's Bank of China.",
-          "bull_case": "Persistent domestic demand weakness could keep the monthly CPI print precisely flat at 0.0%.",
-          "bear_case": "Seasonal food price spikes or slight energy cost recovery will push monthly inflation above or below 0.0%."
-        },
-        "zh": {
-          "title": "中国12月CPI归零概率下降",
-          "summary": "随着国家统计局发布相关数据，中国12月月度通胀率保持在0.0%的概率下跌7%至26%。交易员根据最新的消费者价格指数数据重新评估了持平的可能性。",
-          "drivers": [
-            "国家统计局发布CPI月度数据",
-            "交易员减少对0.0%持平预期的押注",
-            "近期消费者价格指数出现波动"
-          ],
-          "why_matters": "中国的通胀走势直接影响全球大宗商品需求以及中国人民银行的货币政策决策。",
-          "bull_case": "国内需求持续疲软可能导致12月CPI环比精确持平于0.0%。",
-          "bear_case": "季节性食品价格上涨或能源成本回升将推动月度通胀偏离0.0%。"
-        }
-      },
-      "news": [
-        {
-          "title": "China December CPI Monthly Inflation | Lines.com",
-          "url": "https://www.lines.com/prediction-markets/economy/inflation/december-inflation-china-monthly-2026"
-        },
-        {
-          "title": "احتمالات December Inflation China - Monthly: توقّع على Solana",
-          "url": "https://dextrading.com/ar/predictions/december-inflation-china-monthly-2026"
-        },
-        {
-          "title": "Probabilités : Décembre Inflation Chine - Mensuel | DexTrading",
-          "url": "https://dextrading.com/fr/predictions/december-inflation-china-monthly-2026"
-        }
-      ]
-    },
-    {
-      "market": {
-        "id": "6612126",
-        "question": "Will Meta’s market capitalization be between $1.75T and $1.875T at the end of December 2026?",
-        "probability": 0.52,
-        "change_24h": 0.07,
-        "volume_24h": 787.65,
-        "score": 72.9,
-        "url": "https://polymarket.com/event/will-metas-market-capitalization-be-between-1pt75t-and-1pt875t-at-the-end-of-december-2026"
+        "id": "8022942",
+        "question": "Apple (AAPL) Up or Down on December 28?",
+        "probability": 0.125,
+        "change_24h": -0.235,
+        "volume_24h": 2534.25,
+        "score": 238.4,
+        "url": "https://polymarket.com/event/aapl-up-or-down-on-december-28-2026"
       },
       "insight": {
         "category": "business",
         "en": {
-          "title": "Meta Market Cap Surges",
-          "summary": "Meta's market capitalization probability for December 2026 rose to 52% following strong financial modeling data showing the company's valuation hovering around $1.87T. Polymarket traders aggressively repriced shares as TipRanks and financial modeling updates reflected robust FY 2025 performance expectations.",
+          "title": "Apple December 28 Stock Movement Crash",
+          "summary": "Apple's probability of closing higher on December 28 plummeted by 23.5% to 12% as the stock sits flat around $346. Bearish technical price predictions and heavy profit-taking following recent highs drove the sharp decline.",
           "drivers": [
-            "Polymarket traders priced the $1.75T-$1.875T bracket at 43.5%",
-            "Financial Modeling Prep data positioned FY 2025 market cap near $1.87T",
-            "TipRanks data confirmed steady share price gains near $736.89"
+            "Stock price stalled near $346 heading into late December",
+            "Bearish 30-day technical price forecasts dampening momentum",
+            "Aggressive 23.5% drop in probability over the last 24 hours"
           ],
-          "why_matters": "Accurately forecasting Meta's long-term valuation reflects broader market confidence in big tech's artificial intelligence monetization and ad revenue resilience.",
-          "bull_case": "Continuous ad revenue growth and successful AI monetization push Meta's market cap securely above $1.875T by December 2026.",
-          "bear_case": "Regulatory pressures and heavy capital expenditure on the metaverse or AI compress margins, dropping valuation below $1.75T."
+          "why_matters": "Short-term prediction markets reflect shifting retail momentum and volatility around mega-cap tech stocks during holiday-thinned trading sessions.",
+          "bull_case": "A late December tech sector rally could push the closing price above the previous session's benchmark.",
+          "bear_case": "Flat momentum and persistent selling pressure near $346 make an upward close increasingly unlikely."
         },
         "zh": {
-          "title": "Meta市值概率上升",
-          "summary": "随着财务建模数据显示公司估值接近1.87万亿美元，Meta在2026年12月市值落在该区间的概率升至52%。Polymarket交易员积极重新定价，因TipRanks和财务建模更新反映出强劲的2025财年业绩预期。",
+          "title": "苹果12月28日股价上涨概率骤降",
+          "summary": "随着苹果股价在346美元附近窄幅盘整，12月28日收盘上涨的概率暴跌23.5%至12%。偏空的30天技术面预测以及近期高位后的获利回吐推动了此次大幅下跌。",
           "drivers": [
-            "Polymarket交易员将1.75万亿至1.875万亿美元区间定价为43.5%",
-            "财务建模数据将2025财年市值定位在1.87万亿美元附近",
-            "TipRanks数据确认股价稳步上涨至736.89美元附近"
+            "股价逼近年底时在346美元附近停滞不前",
+            "偏空的30天技术价格预测削弱了上涨动能",
+            "过去24小时内概率剧烈下挫23.5%"
           ],
-          "why_matters": "准确预测Meta的长期估值，反映了市场对大型科技公司人工智能变现和广告收入韧性的信心。",
-          "bull_case": "广告收入持续增长与AI商业化成功，推动Meta市值在2026年12月稳超1.875万亿美元。",
-          "bear_case": "监管压力及元宇宙或AI的巨额资本开支压缩利润率，导致估值跌破1.75万亿美元。"
+          "why_matters": "短期预测市场反映了节假日清淡交易期间，散户对大型科技股情绪的剧烈波动。",
+          "bull_case": "年末科技板块的反弹可能将收盘价推高至上一交易日的基准之上。",
+          "bear_case": "346美元附近的盘整态势和持续抛压使得收盘上涨的可能性微乎其微。"
         }
       },
       "news": [
         {
-          "title": "Meta’s Market Cap end of December 2026? Odds on Polymarket | DOXA",
-          "url": "https://doxa.pro/events/meta-s-market-cap-end-of-december-2026"
+          "title": "Apple (AAPL) Up or Down on December 28?",
+          "url": "https://polymarkets.co.il/en/market/aapl-up-or-down-on-december-28-2026"
         },
         {
-          "title": "Meta (META) closes week of Sep 14 at ___? (Resolved)",
-          "url": "https://polymarkets.co.il/en/market/meta-week-september-18-2026"
+          "title": "Will Apple (AAPL) Q4 Services revenue be above __?…",
+          "url": "https://polymarkets.co.il/en/market/will-apple-aapl-q4-services-revenue-be-above-20261008120119000"
         },
         {
-          "title": "Meta’s Market Cap end of December 2026? | Prediction Market Post",
-          "url": "https://predmktpost.com/markets/metas-market-cap-end-of-december-2026"
+          "title": "Will AAPL Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction-stocks/AAPL"
         }
       ]
     },
     {
       "market": {
-        "id": "7126288",
-        "question": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-        "probability": 0.475,
-        "change_24h": 0.065,
-        "volume_24h": 12917.09,
-        "score": 69.11,
-        "url": "https://polymarket.com/event/section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50"
+        "id": "8023000",
+        "question": "USA 500 Up or Down on December 28?",
+        "probability": 0.0425,
+        "change_24h": -0.2275,
+        "volume_24h": 13221.93,
+        "score": 231.62,
+        "url": "https://polymarket.com/event/usa500-up-or-down-on-december-28-2026"
       },
       "insight": {
         "category": "economy",
         "en": {
-          "title": "Aluminum Tariff Odds Rise on Trade Friction",
-          "summary": "The probability that US Section 232 tariffs on Canadian primary aluminum exceed 40-50% by late 2027 rose 6.5% to 48%. This shift follows new Commerce Department scrutiny on derivative metal articles and stricter 85% US metal content threshold rules.",
+          "title": "S&P 500 December 28 Open Market",
+          "summary": "The USA 500 Up or Down prediction market sits at 4% following a sharp 22.8% drop over 24 hours. The movement coincides with the holiday shutdown leading up to Monday, December 28, 2026, after the S&P 500 closed at 7,430.93 ahead of Christmas.",
           "drivers": [
-            "New Commerce Department proposals on Section 232 derivative articles",
-            "Stricter enforcement of the 85% US metal content threshold",
-            "Escalating bilateral trade tensions regarding North American metals supply"
+            "Holiday market closure halting active trading until December 28",
+            "S&P 500 closing at 7,430.93 prior to Christmas Eve",
+            "Extremely low liquidity of around $12 to $21 on PolyScan"
           ],
-          "why_matters": "Changes to Section 232 tariffs directly impact North American manufacturing supply chains, input costs for automakers, and US-Canada diplomatic relations.",
-          "bull_case": "Rising domestic protectionism and stricter metal threshold rules could push Section 232 tariffs well above the 50% threshold by late 2027.",
-          "bear_case": "Continued trade negotiations and North American supply chain integration may prevent aggressive tariff hikes on Canadian primary aluminum."
+          "why_matters": "Low-liquidity prediction contracts around holiday trading schedules often reflect erratic retail positioning rather than macroeconomic shifts.",
+          "bull_case": "A sudden macroeconomic headline or holiday risk-on sentiment could trigger a gap-up opening on Monday, December 28.",
+          "bear_case": "Thin holiday liquidity and negative momentum push the market overwhelmingly toward a 'Down' resolution, keeping the probability depressed."
         },
         "zh": {
-          "title": "铝关税概率因贸易摩擦上升",
-          "summary": "到2027年底，美国对加拿大原铝的232条款关税超过40-50%的概率上升了6.5%，达到48%。这一变化是在美国商务部对衍生金属制品加强审查以及出台更严格的85%美国金属含量门槛规则之后发生的。",
+          "title": "标普500指数12月28日开盘预测",
+          "summary": "在经历24小时内22.8%的大幅下跌后，USA 500涨跌预测市场的概率目前停留在4%。这一变动正值2026年圣诞节前标普500收于7,430.93点之后，市场因节假日休市并等待12月28日星期一重新开盘。",
           "drivers": [
-            "商务部关于232条款衍生品的新提案",
-            "严格执行85%美国金属含量门槛规则",
-            "双边北美金属供应链贸易摩擦升级"
+            "节假日市场休市导致12月28日前交易暂停",
+            "圣诞节前标普500指数收于7,430.93点",
+            "PolyScan平台流动性极低，仅约12至21美元"
           ],
-          "why_matters": "232条款关税的调整直接影响北美制造业供应链、汽车制造商的投入成本以及美加外交关系。",
-          "bull_case": "国内贸易保护主义升温和更严格的金属门槛规则可能推动232关税在2027年底前突破50%。",
-          "bear_case": "持续的贸易谈判和北美供应链整合可能会阻止对加拿大原铝征收激进的高额关税。"
+          "why_matters": "围绕节假日交易日程的低流动性预测合约往往反映出散户的异常持仓，而非宏观经济的根本转变。",
+          "bull_case": "突发的宏观经济头条新闻或节假日风险偏好回暖可能引发12月28日周一的高开。",
+          "bear_case": "节日期间薄弱的流动性与负面动能将使市场几乎一边倒地指向“下跌”结果，令概率维持低位。"
         }
       },
       "news": [
         {
-          "title": "Will the US nationalize AI compute by December 31, 2027?: AI 8% vs market 11% · Oddia",
-          "url": "https://oddia.app/edges/2026-12-25/polymarket/will-the-us-nationalize-ai-compute-by"
+          "title": "USA500 ETF Opens Up or Down on December 28? | PolyScan",
+          "url": "https://polyscan.dev/m/usa500-etf-opens-up-or-down-on-december-28-2026"
         },
         {
-          "title": "Will Canada have the highest unemployment rate since 2016…",
-          "url": "https://polymarkets.co.il/en/market/will-canada-have-the-highest-unemployment-rate-since-2016-this-year"
+          "title": "USA500 ETF Up or Down on December 28? | PolyScan",
+          "url": "https://polyscan.dev/m/usa500-etf-up-or-down-on-december-28-2026"
         },
         {
-          "title": "Vancouver Mayoral Election Winner (Resolved)",
-          "url": "https://polymarkets.co.il/en/market/vancouver-mayoral-election-winner"
+          "title": "S&P 500 closed at 7,430.93 before Christmas, December 25, 2026",
+          "url": "https://premarketdaily.com/2026/12/25/sp-500-rally-leans-on-7378-as-trump-readies-china-chip-curbs"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022992",
+        "question": "SpaceX (SPCX) Up or Down on December 28?",
+        "probability": 0.3,
+        "change_24h": -0.22,
+        "volume_24h": 4632.07,
+        "score": 223.67,
+        "url": "https://polymarket.com/event/spcx-up-or-down-on-december-28-2026"
+      },
+      "insight": {
+        "category": "business",
+        "en": {
+          "title": "SpaceX Stock Slides Despite December Rally",
+          "summary": "SpaceX (NASDAQ: SPCX) dropped 22% in the prediction market despite closing its Christmas Eve session up at $155.15. The recent Starship double-catch milestone and a 12.5% monthly gain failed to sustain bullish prediction momentum heading into the final sessions of December 2026.",
+          "drivers": [
+            "Christmas Eve close at $155.15 following a 12.5% monthly gain",
+            "Starship double-catch technical milestone achieved in mid-December",
+            "Profit-taking and reduced holiday liquidity driving a 22% prediction drop"
+          ],
+          "why_matters": "It highlights how speculative prediction markets can sharply diverge from strong fundamental equity performance and milestone achievements.",
+          "bull_case": "Strong December momentum and successful Starship technical milestones could trigger a year-end buying surge.",
+          "bear_case": "Holiday-thinned liquidity and heavy profit-taking after a 12.5% monthly gain will likely push prices down."
+        },
+        "zh": {
+          "title": "太空探索技术公司股价走势分化",
+          "summary": "尽管SpaceX (NASDAQ:SPC)在平安夜收高至155.15美元，其预测市场概率仍大幅下跌22%。星舰成功实现双捕获里程碑及12.5%的月度涨幅未能维持预测市场的看多动能。",
+          "drivers": [
+            "平安夜收盘价155.15美元，月涨幅达12.5%",
+            "星舰双捕获技术里程碑在12月中旬达成",
+            "假日流动性薄弱与获利回吐导致预测概率大跌22%"
+          ],
+          "why_matters": "这凸显了投机性预测市场可能与强劲的基本面股票表现及技术里程碑出现显著背离。",
+          "bull_case": "12月的强劲动能与星舰成功的技术里程碑可能引发年末购买狂潮。",
+          "bear_case": "月涨幅达12.5%后的获利回吐与假日缩减的流动性将进一步压低价格。"
+        }
+      },
+      "news": [
+        {
+          "title": "SpaceX Stock $155: Week Ahead After Starship Double Catch",
+          "url": "https://financefeeds.com/spacex-spcx-stock-136-wednesday-six-days-before-lock-up-expiry-bull-144-bear-126"
+        },
+        {
+          "title": "SpaceX Stock $155: Nvidia-Report Gain Holds Into Christmas",
+          "url": "https://financefeeds.com/spacex-spcx-stock-155-friday-nvidia-gain-holds-bull-250-bear-147"
+        },
+        {
+          "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
+          "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022949",
+        "question": "Meta (META) Up or Down on December 28?",
+        "probability": 0.0705,
+        "change_24h": -0.1995,
+        "volume_24h": 1031.18,
+        "score": 202.51,
+        "url": "https://polymarket.com/event/meta-up-or-down-on-december-28-2026"
+      },
+      "insight": {
+        "category": "business",
+        "en": {
+          "title": "META December Close Plummets 20%",
+          "summary": "Meta stock recently traded at $736.89, up 0.91% on Thursday following a strong November-to-December rally. The 20% probability drop reflects profit-taking and the statistical hurdle of sustaining an already massive monthly gain.",
+          "drivers": [
+            "Stock surged $96.75 since November 30 close",
+            "Trading near $736.89 with heavy resistance",
+            "Short-term profit-taking after massive December rally"
+          ],
+          "why_matters": "Extremely high historical monthly gains make consecutive daily closes higher statistically difficult to achieve.",
+          "bull_case": "Continued retail and institutional buying momentum could push META past its critical December resistance levels.",
+          "bear_case": "Overbought conditions and inevitable year-end profit-taking make further upward closes statistically unlikely."
+        },
+        "zh": {
+          "title": "Meta年末收盘概率大跌",
+          "summary": "Meta股价近期收于736.89美元，周四上涨0.91%，此前经历了一轮强劲的涨势。概率下跌20%反映了投资者在大幅月度上涨后的获利回吐压力。",
+          "drivers": [
+            "自11月30日收盘以来股价已大涨96.75美元",
+            "股价交投于736.89美元附近面临重阻力",
+            "创纪录月度涨幅后出现明显的获利回吐"
+          ],
+          "why_matters": "极高的月度历史涨幅使得持续的日收盘价走高在统计学上变得异常困难。",
+          "bull_case": "散户与机构的持续买入动能可能推动META突破关键的年末阻力位。",
+          "bear_case": "超买状态和不可避免的年终获利回吐使进一步收高在统计上概率极低。"
+        }
+      },
+      "news": [
+        {
+          "title": "Meta (META) Up or Down on December 28?",
+          "url": "https://polymarkets.co.il/en/market/meta-up-or-down-on-december-28-2026"
+        },
+        {
+          "title": "Will META Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction/stocks/META"
+        },
+        {
+          "title": "Meta Closing Price Threshold Market Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/finance/stocks/meta-close-above-on-december-28-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8022976",
+        "question": "Will Meta (META) close above $720 on December 28?",
+        "probability": 0.9695,
+        "change_24h": 0.1945,
+        "volume_24h": 1376.12,
+        "score": 197.64,
+        "url": "https://polymarket.com/event/meta-close-above-720-on-december-28-2026"
+      },
+      "insight": {
+        "category": "business",
+        "en": {
+          "title": "Meta Surges Past $730 Toward $720 Target",
+          "summary": "Meta Platforms stock rose to $737, surging $96.75 since November 30 to approach its best December since 2013. This strong upward momentum pushed the probability of closing above $720 to 97%.",
+          "drivers": [
+            "Stock trading at $737, comfortably above the $720 threshold",
+            "Significant monthly gain of $96.75 from November 30 close",
+            "Tracking toward its strongest December performance since 2013"
+          ],
+          "why_matters": "Demonstrates exceptional year-end equity strength and resilience in large-cap technology valuations.",
+          "bull_case": "With the stock already trading above $737, ongoing year-end momentum virtually guarantees a close above $720.",
+          "bear_case": "A sudden macro shock or broad market sell-off before market close could trigger a sharp correction."
+        },
+        "zh": {
+          "title": "Meta大涨突破737美元",
+          "summary": "Meta股价升至737美元，自11月30日以来大涨96.75美元，有望创下2013年以来最佳12月表现。这一强劲势头将收于720美元上方的概率推高至97%。",
+          "drivers": [
+            "股价现报737美元，舒适越过720美元阈值",
+            "自11月30日收盘以来大幅上涨96.75美元",
+            "正朝着2013年以来最强12月表现迈进"
+          ],
+          "why_matters": "展现了大型科技股在年底的非凡韧性与强劲估值表现。",
+          "bull_case": "鉴于股价已交投于737美元上方，年末惯性动能几乎确保能收在720美元以上。",
+          "bear_case": "收盘前若突发宏观冲击或遭遇大盘抛售，可能引发急剧回调。"
+        }
+      },
+      "news": [
+        {
+          "title": "Meta Closing Price Threshold Market Odds | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/finance/stocks/meta-close-above-on-december-28-2026"
+        },
+        {
+          "title": "Will META Reach $0? Stock Price Prediction 2026–2036 | CandleRank",
+          "url": "https://candlerank.com/price-prediction/stocks/META"
+        },
+        {
+          "title": "Why Is Meta Platforms, Inc. Stock Up Today? (December 28, 2026) | WhyIs — Stock Movement Explained",
+          "url": "https://www.whyisstock.com/stocks/META"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "7991328",
+        "question": "Will Anthropic (ANT) hit (LOW) $60 before 2028?",
+        "probability": 0.15,
+        "change_24h": -0.185,
+        "volume_24h": 810.98,
+        "score": 187.91,
+        "url": "https://polymarket.com/event/will-anthropic-ant-hit-low-60-before-2028"
+      },
+      "insight": {
+        "category": "ai_tech",
+        "en": {
+          "title": "Anthropic $60 Low Plummets on Surge",
+          "summary": "Anthropic's probability of hitting a $60 low dropped sharply by 18.5% to 15%. This sell-off was triggered by bullish analyst targets from Jefferies and Citi, alongside massive infrastructure deals with Broadcom outlining gigawatt capacity through 2028.",
+          "drivers": [
+            "Jefferies calls for $165 price target",
+            "Broadcom outlines massive 2027-2028 capacity",
+            "Citi targets 21% upside amid high valuations"
+          ],
+          "why_matters": "Strong infrastructure commitments and bullish Wall Street notes reduce the near-term risk of a severe market correction.",
+          "bull_case": "Continued massive infrastructure scale-up with Broadcom and high analyst price targets sustain investor confidence and prevent deep sell-offs.",
+          "bear_case": "Extreme valuations exceeding 22x forward sales leave the company vulnerable to sudden macro corrections if growth slows."
+        },
+        "zh": {
+          "title": "Anthropic跌至60美元概率暴跌",
+          "summary": "Anthropic触及60美元低点的概率大幅下跌18.5%至15%。这一走势是由Jefferies和Citi的看涨分析师目标，以及Broadcom公布的2028年庞大基础设施容量规划共同驱动的。",
+          "drivers": [
+            "Jefferies设定165美元目标价",
+            "Broadcom规划2027-2028年庞大容量",
+            "Citi看好21%上涨空间"
+          ],
+          "why_matters": "强劲的基础设施承诺和华尔街的看涨评级降低了短期内大幅回调的风险。",
+          "bull_case": "与Broadcom持续扩大基础设施规模及高额分析师目标价支撑了投资者信心，防止深度抛售。",
+          "bear_case": "估值超过22倍远期销售额，若增长放缓，公司将极易受到宏观回调的冲击。"
+        }
+      },
+      "news": [
+        {
+          "title": "What will Anthropic (ANT) hit before 2028? | Kellian",
+          "url": "https://kellian.app/question/what-will-anthropic-ant-hit-before-2028"
+        },
+        {
+          "title": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number | TIKR.com",
+          "url": "https://www.tikr.com/blog/forget-anthropic-broadcom-has-more-riding-on-the-metr-audit-heres-stephanie-links-60-billion-number"
+        },
+        {
+          "title": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number | TIKR.com",
+          "url": "https://www.tikr.com/pt/blog/forget-anthropic-broadcom-has-more-riding-on-the-metr-audit-heres-stephanie-links-60-billion-number"
         }
       ]
     },
@@ -1358,37 +1126,37 @@
       "market": {
         "id": "7704689",
         "question": "Will Ethereum reach $1,750 by December 31, 2026?",
-        "probability": 0.07,
-        "change_24h": -0.065,
-        "volume_24h": 9981.56,
-        "score": 69.0,
+        "probability": 0.043,
+        "change_24h": -0.177,
+        "volume_24h": 6126.95,
+        "score": 180.79,
         "url": "https://polymarket.com/event/will-ethereum-reach-1750-by-december-31-2026-from-december-9"
       },
       "insight": {
         "category": "crypto",
         "en": {
-          "title": "Ethereum Plunges to 7% on Polymarket",
-          "summary": "Ethereum's probability of reaching $1,750 by December 31, 2026, crashed by 6.5% to just 7% on Polymarket. This drop coincides with technical analysis showing a weak 14-day RSI of 47.87 and broader market uncertainty regarding 2026 price recovery targets.",
+          "title": "Ethereum Drops as Kalshi Odds Shift Lower",
+          "summary": "Ethereum's probability of reaching $1,750 by year-end 2026 plunged to 4% following a 17.7% drop over 24 hours. Kalshi pricing data shows increased market concentration in lower brackets, with a 45% probability now assigned to ETH finishing 2026 between $1,250 and $1,500 as spot prices slip below $1,500.",
           "drivers": [
-            "Polymarket odds dropped 6.5% in 24 hours to 7%",
-            "14-day RSI reading hovering weakly around 47.87",
-            "Crowd probability shifting to lower brackets between $1,250 and $1,749"
+            "Spot ETH prices dropping below the $1,500 threshold",
+            "Kalshi pricing 45% odds for a $1,250 to $1,500 year-end 2026 finish",
+            "RSI dropping to 47.87 amid weakening short-term recovery momentum"
           ],
-          "why_matters": "The sharp repricing highlights fading confidence among derivatives traders regarding Ethereum's medium-term macro recovery timeline through 2026.",
-          "bull_case": "A successful technical rebound toward the $2,000 target could rapidly force market odds higher from the current 7% floor.",
-          "bear_case": "Sustained consolidation below key technical thresholds could easily push Ethereum into the $1,250 range, rendering the $1,750 target unattainable."
+          "why_matters": "The downward shift in long-term prediction markets reflects fading macro conviction and reduced institutional demand for Ethereum over a multi-year horizon.",
+          "bull_case": "A technical breakout past resistance could trigger a 27% recovery toward $2,000, reviving bullish long-term bets.",
+          "bear_case": "Sustained trading below $1,500 and bearish Kalshi distribution indicate long-term stagnation well under the $1,750 target."
         },
         "zh": {
-          "title": "以太坊预测概率骤降",
-          "summary": "Polymarket上以太坊在2026年底前触及1750美元的概率暴跌6.5%至仅剩7%。这一跌幅伴随着技术面显示14日相对强弱指标(RSI)走弱至47.87，反映出市场对2026年长期复苏目标的悲观情绪加剧。",
+          "title": "以太坊下跌致预测概率重挫",
+          "summary": "受24小时内17.7%的跌幅影响，以太坊在2026年底前触及1750美元的概率暴跌至4%。Kalshi定价数据显示，随着现货价格跌破1500美元，市场预期更加悲观，45%的押注集中在2026年底收于1250至1500美元之间。",
           "drivers": [
-            "Polymarket预测概率24小时内大跌6.5%至7%",
-            "14日相对强弱指标RSI疲软停留在47.87附近",
-            "群众预测概率向1250至1749美元的更低区间倾斜"
+            "现货以太坊价格跌破1500美元关口",
+            "Kalshi显示45%概率收于1250至1500美元区间",
+            "RSI跌至47.87，短期反弹动能减弱"
           ],
-          "why_matters": "此次剧烈重定价凸显了衍生品交易员对以太坊截至2026年中期宏观复苏周期的信心正在减弱。",
-          "bull_case": "若技术面成功反弹并向2000美元目标迈进，可能迅速推高目前仅为7%的市场预测概率。",
-          "bear_case": "若持续在关键技术支撑位下方盘整，以太坊极易跌入1250美元区间，导致1750美元目标彻底落空。"
+          "why_matters": "长期预测市场的悲观下修反映出宏观信心消退以及多年期投资视角下机构需求减弱。",
+          "bull_case": "技术面突破阻力位可能引发27%的反弹至2000美元，从而重振看涨信心。",
+          "bear_case": "持续跌破1500美元以及Kalshi偏低的定价表明长期价格将停滞在1750美元目标以下。"
         }
       },
       "news": [
@@ -1401,168 +1169,368 @@
           "url": "https://cryptorank.io/news/feed/f3f94-ethereum-price-prediction-eth-eyes-a-27-recovery-toward-2-000"
         },
         {
-          "title": "Will Ethereum reach $1,750 by December 31, 2026? (27% odds) | Kresmion",
-          "url": "https://kresmion.com/odds/will-ethereum-reach-1750-by-december-31-2026-from-december-9"
+          "title": "Ethereum Year-End 2026 Odds: Where Markets See ETH",
+          "url": "https://www.tapeandodds.com/ethereum-year-end-2026-odds"
         }
       ]
     },
     {
       "market": {
-        "id": "7911554",
-        "question": "Will the U.K.’s September 2026–November 2026 unemployment rate be 4.7%?",
-        "probability": 0.385,
-        "change_24h": -0.065,
-        "volume_24h": 1979.01,
-        "score": 68.3,
-        "url": "https://polymarket.com/event/will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7"
+        "id": "7337255",
+        "question": "US imposes new sanctions on China by December 31, 2026?",
+        "probability": 0.725,
+        "change_24h": -0.165,
+        "volume_24h": 5743.49,
+        "score": 168.76,
+        "url": "https://polymarket.com/event/us-imposes-new-sanctions-on-china-by-december-31-20261120"
+      },
+      "insight": {
+        "category": "politics",
+        "en": {
+          "title": "US-China Sanctions Probability Drops to 72%",
+          "summary": "The probability of new US sanctions on China by the end of 2026 fell 16.5% to 72% amid shifting trade truce extensions and tariff waiver deadlines. Despite the drop, legislative actions like the House chip export restrictions and Marco Rubio's visa actions keep strong baseline expectations.",
+          "drivers": [
+            "Extension of US-China trade truce and Beijing tariff waivers",
+            "US House passage of advanced chip export restriction bills",
+            "State Department visa restrictions announced by Marco Rubio"
+          ],
+          "why_matters": "It reflects ongoing volatility in bipartisan legislative efforts versus executive-level trade negotiations between Washington and Beijing.",
+          "bull_case": "Bipartisan consensus on technology containment and proposed chip export restrictions ensure high likelihood of enactment before late 2026.",
+          "bear_case": "Ongoing trade truce extensions and diplomatic negotiations could defer restrictive trade actions past the December 31 deadline."
+        },
+        "zh": {
+          "title": "美对华制裁预期降至72%",
+          "summary": "由于美中贸易休战延长及关税豁免期限临近，2026年底前美国对华实施新制裁的概率下跌16.5%至72%。尽管概率有所回调，但众议院芯片出口限制法案及马可·鲁比奥的签证管控等立法举措仍支撑了较高预期。",
+          "drivers": [
+            "美中贸易休战期延长及北京关税豁免更新",
+            "美国众议院通过进一步限制芯片出口法案",
+            "国务卿马可·鲁比奥宣布实施新的签证限制"
+          ],
+          "why_matters": "这反映了两党立法遏制科技出口努力与行政层面的经贸谈判之间持续的博弈与动态变化。",
+          "bull_case": "两党在遏制中国高科技发展方面达成共识，加之芯片出口限制法案的推进，确保了制裁落地的高概率。",
+          "bear_case": "贸易休战期的不断延长和外交层面的持续谈判可能会将限制性措施推迟至12月31日之后。"
+        }
+      },
+      "news": [
+        {
+          "title": "New US sanctions on China have the edge for 2026 | Eroteme",
+          "url": "https://www.eroteme.ai/predictions/world/us-new-sanctions-on-china-2026"
+        },
+        {
+          "title": "Will China blacklist or probe Anthropic/OpenAI by 2026? — LLM Odds",
+          "url": "https://llmodds.com/market/will-china-place-anthropic-or-openai-on-its-unreliable-entity-list-or-open-a-formal-regulatory-or-antitrust-probe-into-either-company-by-december-31-2026"
+        },
+        {
+          "title": "US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff",
+          "url": "https://www.techtimes.com/articles/332990/20261225/us-china-trade-truce-extended-beijing-tariff-waivers-face-december-31-cutoff.htm"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "7843698",
+        "question": "June 30, 2027",
+        "probability": 0.52,
+        "change_24h": -0.155,
+        "volume_24h": 1409.44,
+        "score": 158.15,
+        "url": "https://polymarket.com/event/will-the-kospi-close-above-532841-on-june-30-2027"
       },
       "insight": {
         "category": "economy",
         "en": {
-          "title": "UK Unemployment Rate Drops Toward 4.7%",
-          "summary": "The prediction market probability fell 6.5% to 38% as recent Office for National Statistics data showed the UK unemployment rate rising to 4.7% for August–October 2026 before stabilizing. Mixed labor market indicators and shifting wage inflation dynamics have traders reassessing the final September–November 2026 outcome.",
+          "title": "June 30, 2027 Market Re-evaluates Deadlines",
+          "summary": "The prediction market for June 30, 2027 dropped 15.5% to 52% following a surge of regulatory extensions and deadline announcements. Specifically, Oregon delayed toxic-free cosmetics enforcement and Italy extended tourism worker housing project deadlines to this date.",
           "drivers": [
-            "ONS August-October 2026 data hit 4.7%",
-            "Pay growth stopped beating inflation",
-            "Wider Q3 current account deficit of 1.8%"
+            "Oregon delayed toxic-free cosmetics enforcement to June 2027",
+            "Italy extended tourism worker housing project deadlines",
+            "BIR extended micro taxpayer abatement deadline to June 2027"
           ],
-          "why_matters": "Employment metrics dictate Bank of England interest rate paths and overall UK economic recovery sentiment.",
-          "bull_case": "Persistent labor market slack and cooling wage growth will keep the final September-November average pinned squarely at 4.7%.",
-          "bear_case": "Recent volatile monthly fluctuations and stabilizing female participation rates could push the final three-month average above or below 4.7%."
+          "why_matters": "A cluster of major regulatory and corporate deadlines converging on a single date increases the probability weight assigned to it by prediction markets.",
+          "bull_case": "More global regulatory bodies and corporations will establish June 30, 2027 as their official compliance deadline.",
+          "bear_case": "Governments and companies may accelerate or further postpone these deadlines, dispersing the concentration of events on this specific date."
         },
         "zh": {
-          "title": "英国失业率向4.7%靠拢",
-          "summary": "预测市场概率下跌6.5%至38%，因英国国家统计局（ONS）最新数据显示，2026年8至10月失业率升至4.7%后趋于稳定。错综复杂的劳动力市场指标与薪资通胀动态的变化，促使交易员重新评估2026年9至11月的最终结果。",
+          "title": "2027年6月30日市场重新评估",
+          "summary": "随着多项监管宽限期和截止日期密集宣布，2027年6月30日的预测概率下跌15.5%至52%。具体事件包括俄勒冈州推迟无毒化妆品执法，以及意大利延长旅游业工人住房项目期限。",
           "drivers": [
-            "ONS公布8-10月失业率触及4.7%",
-            "薪资增速停止跑赢通胀",
-            "三季度经常帐赤字扩大至1.8%"
+            "俄勒冈州将无毒化妆品执法推迟至2027年6月",
+            "意大利延长旅游业工人住房项目最后期限",
+            "菲律宾BIR将微型纳税人减免期限延至2027年6月"
           ],
-          "why_matters": "就业数据直接决定了英国央行的利率路径以及整体英国经济复苏的市场情绪。",
-          "bull_case": "劳动力市场持续松弛且薪资增长降温，将使9至11月的最终平均值牢牢锁定在4.7%。",
-          "bear_case": "近期月度数据波动及女性参与率趋稳，可能导致最终的三个月平均值偏离4.7%。"
+          "why_matters": "大量重大监管与企业截止日期向同一天集中，直接推高了预测市场对其发生的概率权重。",
+          "bull_case": "更多全球监管机构和企业将2027年6月30日设定为官方合规大限。",
+          "bear_case": "政府和企业可能会加速或进一步推迟这些期限，从而分散该特定日期的事件集中度。"
         }
       },
       "news": [
         {
-          "title": "Quarterly economic commentary - Office for National Statistics",
-          "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/quarterlyeconomiccommentary/julytoseptember2026"
+          "title": "Mercari Mobile: Service Ends June 30, 2027, Port Out by May 31 - SmartScope",
+          "url": "https://smartscope.blog/en/blog/mercari-mobile-service-ends-june-30-2027-port-2026"
         },
         {
-          "title": "Labour Market Overview - December 26 | Hawk 3 Talent Solutions",
-          "url": "https://www.linkedin.com/posts/hawk-3_labour-market-overview-december-26-activity-7541035102974271488-2pSd"
+          "title": "Oregon delays toxic-free cosmetics enforcement to June 2027 — Circular Wire",
+          "url": "https://circularwire.com/articles/oregon-delays-toxic-free-cosmetics-enforcement"
         },
         {
-          "title": "UK Pay Stops Beating Inflation for First Time Since 2023 as Unemployment Rises to 4.7%",
-          "url": "https://worlddailynewshub.blogspot.com/2026/12/uk-pay-stops-beating-inflation-2026.html"
+          "title": "Italy Extends Deadline for Tourism Worker Housing Projects to June 30, 2027",
+          "url": "https://www.vinetur.com/en/20261223113989/italy-extends-deadline-for-tourism-worker-housing-projects-to-june-30-2027.html"
         }
       ]
     },
     {
       "market": {
-        "id": "7277666",
-        "question": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-        "probability": 0.455,
-        "change_24h": -0.06,
-        "volume_24h": 19797.24,
-        "score": 64.3,
-        "url": "https://polymarket.com/event/b300-average-rental-price-in-february-2027-above-10pt00"
+        "id": "7989837",
+        "question": "Will NVIDIA close at or below $100.42 by March 31, 2027?",
+        "probability": 0.25,
+        "change_24h": 0.155,
+        "volume_24h": 847.08,
+        "score": 157.93,
+        "url": "https://polymarket.com/event/will-nvidia-close-20pct-below-pre-jensen-return-low-by-march-31"
       },
       "insight": {
         "category": "ai_tech",
         "en": {
-          "title": "Ornn B300 Rental Prices Slide Down",
-          "summary": "The probability of Ornn B300 rental prices exceeding $10.00 in February 2027 dropped 6.0% to 46%. This decline follows sliding odds for December B300 and H200 GPU rental markets as hardware costs compress.",
+          "title": "Nvidia Downside Bet Jumps on 2027 CapEx",
+          "summary": "The probability of Nvidia dropping to $100.42 by March 2027 surged 15.5% to 25%. This move follows major analysts revising 2027 price targets amid slowing tech capital expenditure forecasts.",
           "drivers": [
-            "December 2026 B300 rental odds slide",
-            "H200 GPU rental prices fall below $5.75",
-            "Broader hardware rental price compression"
+            "Top bull cuts Nvidia 2027 price target",
+            "Big tech hyperscaler 2027 CapEx concerns",
+            "Nvidia stock down roughly 24% year-to-date"
           ],
-          "why_matters": "GPU rental prices are a critical leading indicator for cloud compute margins and enterprise AI infrastructure costs.",
-          "bull_case": "Surging enterprise demand for massive LLM training could push scarce next-gen hardware rental rates back above $10.00.",
-          "bear_case": "Rapid semiconductor manufacturing supply growth and cloud provider price competition will drive compute rental rates lower."
+          "why_matters": "It reflects growing market skepticism over whether mega-cap tech spending on AI infrastructure can sustain Nvidia's valuation through 2027.",
+          "bull_case": "Hyperscaler AI spending drastically accelerates, driving Nvidia earnings higher and keeping the stock well above $100.",
+          "bear_case": "AI infrastructure spending hits a wall in 2027, triggering a severe correction that pushes Nvidia below $100.42."
         },
         "zh": {
-          "title": "Ornn B300 租金价格下跌",
-          "summary": "Ornn B300 在2027年2月平均租金超过10.00美元的概率下跌6.0%至46%。这一跌幅紧随12月B300及H200 GPU租赁市场预期的走低，反映出硬件成本的压缩。",
+          "title": "英伟达2027年跌破100美元概率上升",
+          "summary": "英伟达在2027年3月前跌至100.42美元及以下的概率大涨15.5%至25%。这一变动源于分析师下调2027年目标价，以及市场对大型科技公司资本开支放缓的担忧。",
           "drivers": [
-            "2026年12月B300租赁预期下滑",
-            "H200 GPU租赁价格跌破5.75美元",
-            "整体硬件租赁价格面临压缩趋势"
+            "顶级多头下调英伟达2027年目标价",
+            "科技巨头2027年资本开支增长存疑",
+            "英伟达年内股价已下跌约24%"
           ],
-          "why_matters": "GPU租赁价格是衡量云端算力利润率和企业AI基础设施成本的关键领先指标。",
-          "bull_case": "企业对大规模大模型训练的激增需求，可能将稀缺的下一代硬件租金重新推高至10美元以上。",
-          "bear_case": "半导体制造供应的快速增长与云服务商的价格竞争，将持续压低算力租赁价格。"
+          "why_matters": "这反映出市场对AI基础设施支出能否支撑英伟达估值持续到2027年的怀疑加剧。",
+          "bull_case": "科技巨头AI支出大幅加速，推高英伟达盈利，使其股价远高于100美元。",
+          "bear_case": "AI基础设施支出在2027年见顶回落，引发股价深度调整并跌破100.42美元。"
         }
       },
       "news": [
         {
-          "title": "B300 average rental price in February 2027 odds: Above $6.00 99% (22 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/q/b300-average-rental-price-in-february-2027"
+          "title": "NVDA Close vs. Pre-Jensen-Return Low | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/business/how-far-below-pre-jensen-return-low-will-nvda-close-by-march-31"
         },
         {
-          "title": "ফেব্রুয়ারি 2027 মাসে B300 এর গড় ভাড়া কত? অডস | DexTrading",
-          "url": "https://dextrading.com/bn/predictions/b300-average-rental-price-in-february-2027"
+          "title": "NVIDIA (NVDA) closes week of Dec 8 at ___? (Resolved)",
+          "url": "https://polymarkets.co.il/en/market/nvda-week-december-12-2025"
         },
         {
-          "title": "Who will be arrested before 2027 odds: John Brennan 3% (22 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/q/who-will-be-arrested-before-2027"
+          "title": "Nvidia’s biggest bull resets his stock price target for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bull-resets-stock-181700858.html"
         }
       ]
     },
     {
       "market": {
-        "id": "7362358",
-        "question": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-        "probability": 0.475,
-        "change_24h": 0.06,
-        "volume_24h": 8521.08,
-        "score": 63.93,
-        "url": "https://polymarket.com/event/h200-average-rental-price-in-march-2027-above-5pt00"
+        "id": "6404392",
+        "question": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?",
+        "probability": 0.4,
+        "change_24h": -0.145,
+        "volume_24h": 3005.76,
+        "score": 148.48,
+        "url": "https://polymarket.com/event/will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-march-2027-meeting"
       },
       "insight": {
-        "category": "ai_tech",
+        "category": "economy",
         "en": {
-          "title": "Ornn H200 Rental Prices Surge",
-          "summary": "The probability of Ornn H200 average rental prices exceeding $5.00 in March 2027 rose 6% to 48%. This upward movement was driven by shifting wallet activities and broader trends in high-performance GPU rental markets.",
+          "title": "Chile Rate Hike Odds Drop",
+          "summary": "The probability of a 25 bps hike at the March meeting fell to 40% following weak growth projections. The central bank recently raised rates to 4.75% while forecasting a 0.5% GDP contraction for 2026.",
           "drivers": [
-            "Wallet 10x88d9 and Wallet 30xfe41 repositioning",
-            "Short-term H200 rental price fluctuations in December",
-            "Spillover speculation from H100 rental pricing trends"
+            "December Monetary Policy Report projected 0.5% GDP contraction",
+            "Recent rate hike to 4.75% prompted a pause expectation",
+            "Weaker economic activity and lower spending outlook"
           ],
-          "why_matters": "GPU rental pricing serves as a key economic barometer for enterprise AI infrastructure demand and hardware depreciation rates.",
-          "bull_case": "Persistent enterprise demand for advanced AI training clusters will keep rental prices above $5.00 through 2027.",
-          "bear_case": "Rapid deployment of next-generation B300 chips will cause legacy H200 rental prices to plummet below $5.00."
+          "why_matters": "It signals that Chile's central bank may halt its tightening cycle earlier than expected due to mounting recession risks.",
+          "bull_case": "Persistent inflation surprises force the Board to resume hiking rates by 25 bps at the March meeting.",
+          "bear_case": "Bleak growth forecasts and slowing economic activity lead the central bank to pause rates."
         },
         "zh": {
-          "title": "Ornn H200 租赁价格上涨",
-          "summary": "2027年3月Ornn H200平均租赁价格超过5.00美元的概率上升6%至48%。这一走势主要受到核心钱包资金重新布局以及高性能GPU租赁市场近期波动的影响。",
+          "title": "智利加息预期大幅降温",
+          "summary": "由于疲软的经济增长预测，3月会议加息25个基点的概率降至40%。此前央行将利率上调至4.75%，并预测2026年GDP将萎缩0.5%。",
           "drivers": [
-            "Wallet 10x88d9与Wallet 30xfe41调整仓位",
-            "12月份H200短期租赁价格波动引发联想",
-            "H100租赁价格走势产生的溢出投机情绪"
+            "12月货币政策报告预测2026年GDP将萎缩0.5%",
+            "近期利率已升至4.75%引发暂停加息预期",
+            "经济活动增长乏力及支出前景疲软"
           ],
-          "why_matters": "GPU租赁价格是衡量企业AI基础设施需求和硬件折旧率的重要经济晴雨表。",
-          "bull_case": "企业对先进AI训练集群的持续需求将支撑H200租赁价在2027年保持在5美元以上。",
-          "bear_case": "下一代B300芯片的快速部署将导致旧款H200租赁价格跌破5.00美元。"
+          "why_matters": "这表明由于衰退风险加剧，智利央行可能会比预期更早结束紧缩周期。",
+          "bull_case": "持续的通胀意外迫使理事会在3月会议上恢复加息25个基点。",
+          "bear_case": "黯淡的增长预测和放缓的经济活动促使央行选择暂停加息。"
         }
       },
       "news": [
         {
-          "title": "H200 average rental price in March 2027 odds: Above $3.00 96% (24 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/q/h200-average-rental-price-in-march-2027"
+          "title": "Monetary Policy Report December 2026 - Banco Central de Chile",
+          "url": "https://www.bcentral.cl/en/web/banco-central/contenido/-/detalle/publicaciones/politica-monetaria/informe-de-politica-monetaria-diciembre-2026"
         },
         {
-          "title": "Polymarket politics odds: laws, appointments, courts and leaders (22 Dec) | PredictRips",
-          "url": "https://predictrips.com/odds/polymarket/politics"
+          "title": "El Banco Central de Chile sube su tasa a 4,75% y proyecta una caída de 0,5% del PIB en 2026 - Chile-US Chamber of Commerce",
+          "url": "https://www.chileus.org/banco-central-sube-tasa-ipom-diciembre-2026"
         },
         {
-          "title": "December H100 GPU rental above $2.80: odds rise | OddsQ",
-          "url": "https://oddsq.com/e/h100-gpu-rental-price-december-2026?f=f_20261226T1100_267cb4"
+          "title": "Informe de Política Monetaria diciembre 2026 - Banco Central de Chile",
+          "url": "https://www.bcentral.cl/contenido/-/detalle/publicaciones/politica-monetaria/informe-de-politica-monetaria-diciembre-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "8028125",
+        "question": "Will ISM Services PMI be between 55.0 and 55.9 in December?",
+        "probability": 0.285,
+        "change_24h": 0.14,
+        "volume_24h": 4817.93,
+        "score": 143.68,
+        "url": "https://polymarket.com/event/will-ism-services-pmi-be-between-55pt0-and-55pt9-in-december"
+      },
+      "insight": {
+        "category": "economy",
+        "en": {
+          "title": "ISM Services PMI Surges 14%",
+          "summary": "The probability for the ISM Services PMI bracket of 55.0 to 55.9 rose 14% to 28% over the past 24 hours. This movement was driven by new AI predictive models and preliminary sector analyses on Lines.com pointing toward a resilient services economy.",
+          "drivers": [
+            "AI models forecasting a 55.0-55.9 bracket outcome",
+            "Lines.com analysis highlighting resilient service sector data",
+            "Increased prediction volume on Solana-based forecasting platforms"
+          ],
+          "why_matters": "The ISM Services PMI is a primary gauge of US economic momentum, directly influencing Federal Reserve interest rate expectations.",
+          "bull_case": "Persistent consumer spending and robust employment trends will push the final PMI index squarely into the 55.0-55.9 range.",
+          "bear_case": "Unexpected supply chain contractions or cooling demand could easily drag the index below the 55.0 threshold."
+        },
+        "zh": {
+          "title": "服务业PMI预期上涨14%",
+          "summary": "ISM服务业PMI在55.0至55.9区间的概率在过去24小时内上涨了14%至28%。这一波动主要受到AI预测模型以及Lines.com上指出服务业韧性的初步行业分析的驱动。",
+          "drivers": [
+            "AI模型预测结果落入55.0-55.9区间",
+            "Lines.com分析凸显服务业数据表现强劲",
+            "Solana预测平台上的交易量显著增加"
+          ],
+          "why_matters": "ISM服务业PMI是衡量美国经济动能的关键指标，直接影响美联储的利率预期。",
+          "bull_case": "持续的消费支出和稳健的就业趋势将把最终的PMI指数推入55.0至55.9的区间。",
+          "bear_case": "意外的供应链收缩或需求降温可能会轻易将指数拉低至55.0以下。"
+        }
+      },
+      "news": [
+        {
+          "title": "ISM Services PMI December 2026 Bracket Market | Lines.com",
+          "url": "https://www.lines.com/prediction-markets/economy/macro-indicators/ism-services-pmi-december-2026"
+        },
+        {
+          "title": "ISM Services PMI - December 2026 - AI Picks 55.0–55.9 (23%)",
+          "url": "https://polymira.org/p/ism-services-pmi-december-2026"
+        },
+        {
+          "title": "ISM Services PMI - December 2026のオッズ・Solanaで予測 | DexTrading",
+          "url": "https://dextrading.com/ja/predictions/ism-services-pmi-december-2026"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "7362309",
+        "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+        "probability": 0.0245,
+        "change_24h": -0.134,
+        "volume_24h": 93777.08,
+        "score": 138.97,
+        "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026-above-5pt50"
+      },
+      "insight": {
+        "category": "ai_tech",
+        "en": {
+          "title": "Ornn H200 Rental Prices Crash Below $5.50",
+          "summary": "The probability that Ornn H200 rental prices exceed $5.50 in December 2026 plummeted to 2% following a sharp 13.4% daily drop. This movement reflects plunging hardware leasing costs as newer next-generation chips flood the cloud infrastructure market.",
+          "drivers": [
+            "Surging supply of next-generation B300 chips depressing H200 rates",
+            "Cloud providers cutting hourly GPU rental prices amid fierce competition",
+            "Weaker-than-expected enterprise demand for legacy H200 clusters"
+          ],
+          "why_matters": "Declining GPU rental costs reduce cloud margins while accelerating AI model training accessibility for startups.",
+          "bull_case": "Unexpected enterprise AI training demand surges could push spot rental rates back above the $5.50 threshold.",
+          "bear_case": "Rapid hardware depreciation and massive B300 deployment will continue driving H200 rental prices downward."
+        },
+        "zh": {
+          "title": "Ornn H200 租赁价跌破 5.50 美元",
+          "summary": "由于单日暴跌 13.4%，2026 年 12 月 Ornn H200 平均租赁价格超过 5.50 美元的概率已跌至 2%。这一变动反映随着新一代芯片涌入云基础设施市场，硬件租赁成本正大幅下滑。",
+          "drivers": [
+            "新一代 B300 芯片供应激增压低了 H200 的租赁费率",
+            "云服务商在激烈竞争中下调了每小时 GPU 租赁价格",
+            "企业对旧款 H200 集群的需求低于预期"
+          ],
+          "why_matters": "GPU 租赁成本下降压缩了云厂商利润，但加速了初创公司进行 AI 模型训练的普及。",
+          "bull_case": "企业端 AI 训练需求意外飙升可能将现货租赁价格重新推高至 5.50 美元以上。",
+          "bear_case": "硬件快速折旧以及 B300 的大规模部署将继续推动 H200 租赁价格下行。"
+        }
+      },
+      "news": [
+        {
+          "title": "Will the average Ornn H200 rental price… — 23% | OddsShift",
+          "url": "https://oddsshift.com/radar/h200-average-rental-price-in-december-2026-above-5pt50"
+        },
+        {
+          "title": "H200 average rental price in December 2026 odds: Above $5.00 99% (22 Dec) | PredictRips",
+          "url": "https://predictrips.com/odds/q/h200-average-rental-price-in-december-2026"
+        },
+        {
+          "title": "احتمالات متوسط سعر الإيجار في H200 في ديسمبر 2026؟ | DexTrading",
+          "url": "https://dextrading.com/ar/predictions/h200-average-rental-price-in-december-2026?o=7362309&s=no"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "7330470",
+        "question": "Will the Fear & Greed Index be between 45 and 55 on March 31?",
+        "probability": 0.21,
+        "change_24h": -0.11,
+        "volume_24h": 642.62,
+        "score": 112.81,
+        "url": "https://polymarket.com/event/will-the-fear-greed-index-be-45-55-on-march-31-2027"
+      },
+      "insight": {
+        "category": "other",
+        "en": {
+          "title": "Will the Fear & Greed Index be between 45 and 55 on March 31?",
+          "summary": "Insight generation encountered an error. Raw market data shown.",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "Please check API keys and retry."
+        },
+        "zh": {
+          "title": "Will the Fear & Greed Index be between 45 and 55 on March 31?",
+          "summary": "洞察生成遇到错误，仅显示市场原始数据。",
+          "drivers": [
+            "Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/"
+          ],
+          "why_matters": "请检查 API 密钥后重试。"
+        }
+      },
+      "news": [
+        {
+          "title": "احتمالات مؤشر الخوف والجشع في 31 مارس؟: توقّع على Solana",
+          "url": "https://dextrading.com/ar/predictions/fear-greed-index-on-march-31-2027"
+        },
+        {
+          "title": "Stockcast Daily Market Briefing | Congressional Disclosure Tracker · Taiwan Stocks · Fear & Greed 2026-12-27",
+          "url": "https://stockcast.tw/en/briefing/2026-12-27"
+        },
+        {
+          "title": "Alphabet’s Market Cap end of October 2026? (Resolved)",
+          "url": "https://polymarkets.co.il/en/market/alphabets-market-cap-end-of-october-2026"
         }
       ]
     }
   ],
-  "twitter_thread": "🔮 PolyLens Battle Cards — Dec 28, 2026 06:01 UTC\n\nAI breaks down 5 key prediction markets: who's winning, who's bluffing 👇\n\n[1/6]\n\n---\n\n🥊 ₿ Bitcoin Up or Down - December 28, 12:45AM-12:50AM ET\n\n✅ YES — 0%  ▼-49.5%\n\"A sudden surge in post-holiday ETF inflows pushes Bitcoin back above key resistance levels…\"\n\n❌ NO — 100%\n\"Continued failure to defend $48,000 leads to accelerated liquidations as holiday liquidity…\"\n\n\n\n---\n\n🥊 ₿ Bitcoin Up or Down on December 28?\n\n✅ YES — 10%  ▼-40.5%\n\"Active dip-buying and strong support near the $46,000–$48,000 range could trigger a late s…\"\n\n❌ NO — 90%\n\"Extremely low overall market volume and concentrated selling pressure below $50,000 will l…\"\n\n🤖 Strong NO convic\n\n---\n\n🥊 🔥 Houthis capture Taiz city by December 31?\n\n✅ YES — 26%  ▼-39.6%\n\"Confirmed visual evidence of Houthi forces securing key high ground in central Taiz could …\"\n\n❌ NO — 74%\n\"Pro-government reinforcements successfully repelling the advance and holding the castle wi…\"\n\n🤖 NO moment\n\n---\n\n🥊 ₿ Bitcoin Up or Down - December 28, 12:00AM-1:00AM ET\n\n✅ YES — 82%  ▲+31.5%\n\"Momentum from the Christmas recovery pushes Bitcoin to break firmly past $50,000 by the ho…\"\n\n❌ NO — 18%\n\"Failure to hold $50,000 triggers profit-taking, causing a sharp reversal below the critica…\"\n\n🤖\n\n---\n\n🥊 📈 Will the median home value in Miami be between $851,000 and $870,000 on …\n\n✅ YES — 71%  ▲+27.7%\n\"Continued inventory shortages and steady price gains will push median values directly into…\"\n\n❌ NO — 29%\n\"Slowing transaction volume and falling sales numbers in Florida could sta\n\n---\n\n🔗 Full analysis + 30 markets → https://www.hika.fyi\n\nFree · Updated every 8h · AI-powered\n#Polymarket #PredictionMarkets #BattleCard\n\n[6/6]",
-  "reddit_post": "**PolyLens Daily Digest — Dec 28, 2026 06:01 UTC**\n\nAI-powered summary of today's biggest Polymarket movers (updated every 8 hours).\n\n---\n\n## 1. ₿ Bitcoin Fails to Hold $50K\n\n**0% YES** | **-49.5%** (24h) | Vol: $28,839\n\nBitcoin's probability crashed after failing to hold the $50,000 threshold following a brief Christmas Day rally. The failure to sustain key psychological levels amid low holiday trading volume triggered heavy selling pressure.\n\n**Key Drivers:**\n- Bitcoin failed to hold $50,000 after a Christmas Day spike\n- Low holiday trading volume exacerbated downside volatility\n- Prices dropped toward the $48,000 range heading into December 28\n\n*[View on Polymarket](https://polymarket.com/event/btc-updown-5m-1798436700)*\n\n---\n\n## 2. ₿ Bitcoin Faces Sharp Drop in Prediction Market\n\n**10% YES** | **-40.5%** (24h) | Vol: $15,486\n\nBitcoin's probability on December 28 dropped by 40.5% as prediction markets priced in tight trading ranges between $48,000 and $52,000. Recent data shows active dip-buying with lower wicks on technical candles, yet overall market volume remains thin at around $3,328.\n\n**Key Drivers:**\n- Prediction market volume remains thin at $3,328\n- Trading range concentrated heavily in $48,000-$50,000 bracket\n- Technical candles show active dip-buying with lower wicks\n\n*[View on Polymarket](https://polymarket.com/event/btc-updown-1d-1798390800)*\n\n---\n\n## 3. 🔥 Houthi Taiz Capture Odds Crash\n\n**26% YES** | **-39.6%** (24h) | Vol: $154,956\n\nThe probability of a Houthi capture of Taiz plummeted 39.6% to 26% following conflicting reports over territorial gains. Initial optimism spiked after claims of capturing the castle overlooking Yemen's third-largest city, but subsequent verification failures drove the sell-off.\n\n**Key Drivers:**\n- Houthi officials claimed control of the Taiz castle\n- Conflicting reports on territorial control emerged\n- Rapid profit-taking after initial odds surged to 64%\n\n*[View on Polymarket](https://polymarket.com/event/houthis-capture-taiz-city-by-december-31)*\n\n---\n\n## 4. ₿ Bitcoin Surges on Christmas Rally\n\n**82% YES** | **+31.5%** (24h) | Vol: $23,246\n\nBitcoin climbed significantly over the holiday weekend, trading near the $48,000 to $50,000 range. The 31.5% surge in market probability follows a recovery from its early December lows.\n\n**Key Drivers:**\n- Bitcoin recovered 13.7% from its December 5 low of $43,018\n- Holiday trading volume supported upward price momentum near $50K\n- Markets closed on Christmas Day reduced immediate downside macro pressure\n\n*[View on Polymarket](https://polymarket.com/event/btc-updown-1h-1798434000)*\n\n---\n\n## 5. 🔥 Miami Home Value Surge Drives Up Odds\n\n**71% YES** | **+27.7%** (24h) | Vol: $3,672\n\nThe prediction market probability jumped 27.7% to 71% as recent Miami-Dade real estate reports showed steady price appreciation, with single-family median prices reaching $706,000 in October 2026. This upward momentum brings home values closer to the targeted $851,000 to $870,000 year-end bracket.\n\n**Key Drivers:**\n- October 2026 Miami-Dade single-family median rose to $706,000\n- Southern Florida home prices continue climbing despite fewer sales\n- Rapid price appreciation closing gap to $851K-$870K target\n\n*[View on Polymarket](https://polymarket.com/event/will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026)*\n\n---\n\n## 6. 🔥 EWY ETF Drops Amid Trump Export Controls\n\n**12% YES** | **-27.5%** (24h) | Vol: $533\n\nThe South Korea ETF (EWY) probability of closing up has plunged to 12% following a sharp 24-hour drop. This downward pressure is driven by President Trump signing strict new semiconductor export controls, impacting key Korean tech equities.\n\n**Key Drivers:**\n- Trump signing new semiconductor export control legislation\n- Semiconductor sector falling 0.90% in recent market close\n- Heavy liquidity shifts and bearish weekend price expectations\n\n*[View on Polymarket](https://polymarket.com/event/ewy-up-or-down-on-december-28-2026)*\n\n---\n\n## 7. 🔥 Apple Market Cap Surge to $5.25T\n\n**64% YES** | **+24.5%** (24h) | Vol: $1,229\n\nApple's market capitalization probability surged to 64% with a 24.5% daily gain, driven by strong year-end macroeconomic data and projections. TradingPlatforms reports increasing confidence that Apple could approach the $6 trillion milestone.\n\n**Key Drivers:**\n- TradingPlatforms projections suggesting a push toward $6 trillion\n- Strong year-end stock performance closing near $345\n- Polymarket heavy capital rotation into the $4.50T-$5.50T brackets\n\n*[View on Polymarket](https://polymarket.com/event/will-apples-market-capitalization-be-between-5pt00t-and-5pt50t-at-the-end-of-2026-1785882876127)*\n\n---\n\n## 8. 🌍 Hezbollah Focus Shifts Inward Amid Lebanese Strife\n\n**12% YES** | **-21.3%** (24h) | Vol: $13,987\n\nThe probability dropped sharply to 12% following intense internal clashes between Hezbollah and the Lebanese government near Beirut Airport on December 26, 2026. This domestic political crisis has temporarily overshadowed cross-border hostilities with Israel, despite ongoing IDF airstrikes in the Bekaa region.\n\n**Key Drivers:**\n- Hezbollah engaged in domestic power struggles near Beirut Airport on December 21-26\n- IDF killed high-ranking Hezbollah figures during internal Lebanese clashes on December 26\n- Israel's Northern Command reported Hezbollah rebuilding forces, prompting local defensive focus\n\n*[View on Polymarket](https://polymarket.com/event/will-hezbollah-target-israel-by-december-31-2026)*\n\n---\n\n*Source: [PolyLens](https://www.hika.fyi) — free AI prediction market intelligence, updated every 8 hours*\n*[Subscribe to the 8-hour email digest](https://www.hika.fyi)*"
+  "twitter_thread": "🔮 PolyLens Battle Cards — Dec 28, 2026 19:03 UTC\n\nAI breaks down 5 key prediction markets: who's winning, who's bluffing 👇\n\n[1/6]\n\n---\n\n🥊 🔥 Will the US strike 8 countries in 2026?\n\n✅ YES — 50%  ▼-84.0%\n\"Sudden escalation in multiple theaters could unexpectedly push the total strike count back…\"\n\n❌ NO — 50%\n\"Current data shows limited geographical spread, making 8 countries statistically impossibl…\"\n\n🤖 Too close t\n\n---\n\n🥊 📈 USA500 ETF closes above $735 on December 28?\n\n✅ YES — 99%  ▲+52.3%\n\"Continued year-end market rallies and strong macroeconomic data will easily keep the ETF a…\"\n\n❌ NO — 1%\n\"An unprecedented macroeconomic shock or sudden massive market sell-off before December 28 …\"\n\n🤖 YES con\n\n---\n\n🥊 ₿ Bitcoin Up or Down - December 28, 1:00PM-2:00PM ET\n\n✅ YES — 6%  ▼-44.5%\n\n❌ NO — 94%\n\n🤖 Strong NO conviction 🔴\n📊 hika.fyi  [4/6]\n\n---\n\n🥊 💼 Tesla (TSLA) Up or Down on December 28?\n\n✅ YES — 3%  ▼-44.0%\n\"A late-December short squeeze above $380 could spark unexpected upward momentum heading in…\"\n\n❌ NO — 97%\n\"Low holiday liquidity and bearish technical resistance will likely pin the stock well belo…\"\n\n🤖 Strong NO co\n\n---\n\n🥊 ₿ Will the price of Ethereum be above $1,600 on December 29?\n\n✅ YES — 12%  ▼-41.5%\n\"A sudden reversal in spot Ethereum ETF outflows could trigger a sharp relief rally back ab…\"\n\n❌ NO — 88%\n\"Persistent selling pressure and macroeconomic headwinds will keep ETH pinned below $1,60\n\n---\n\n🔗 Full analysis + 30 markets → https://www.hika.fyi\n\nFree · Updated every 8h · AI-powered\n#Polymarket #PredictionMarkets #BattleCard\n\n[6/6]",
+  "reddit_post": "**PolyLens Daily Digest — Dec 28, 2026 19:03 UTC**\n\nAI-powered summary of today's biggest Polymarket movers (updated every 8 hours).\n\n---\n\n## 1. 🔥 US Strike 8 Countries Plummets\n\n**0% YES** | **-84.0%** (24h) | Vol: $45,794\n\nThe probability crashed by 84% to 0% after recent analysis and headlines confirmed the target is unlikely to be met. Media outlets like Eroteme and PredictRips adjusted their odds as focus narrowed to specific regional actions.\n\n**Key Drivers:**\n- Eroteme and PredictRips reporting strike unlikelihood\n- Focus shifted to specific Iran and Africa actions\n- Lack of broad multi-nation escalation data\n\n*[View on Polymarket](https://polymarket.com/event/will-the-us-strike-8-countries-in-2026)*\n\n---\n\n## 2. 🔥 USA500 ETF surges to 99% probability\n\n**99% YES** | **+52.3%** (24h) | Vol: $4,490\n\nThe USA500 ETF contract for closing above $735 on December 28 surged by 52.3% over 24 hours to reach a 99% implied probability. This extreme bullish pricing reflects strong recent market momentum and high underlying equity index valuations heading into late December.\n\n**Key Drivers:**\n- 24-hour probability spike of 52.3%\n- Strong underlying equity index performance\n- High implied probability from recent buy-in\n\n*[View on Polymarket](https://polymarket.com/event/usa500-etf-closes-above-735-on-december-28-2026)*\n\n---\n\n## 3. ₿ Bitcoin Up or Down - December 28, 1:00PM-2:00PM ET\n\n**6% YES** | **-44.5%** (24h) | Vol: $24,992\n\nInsight generation encountered an error. Raw market data shown.\n\n**Key Drivers:**\n- Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/\n\n*[View on Polymarket](https://polymarket.com/event/btc-updown-1h-1798480800)*\n\n---\n\n## 4. 📊 TSLA Plunges as December 28 Nears\n\n**3% YES** | **-44.0%** (24h) | Vol: $1,744\n\nTesla's prediction market probability plummeted 44% to 3% as technical analysis from Wicked Stocks and options expiration data pointed toward stagnant year-end trading near $394. The shift reflects declining expectations of a sharp directional breakout ahead of the New Year's holiday week.\n\n**Key Drivers:**\n- Wicked Stocks technical analysis targeting $394 levels\n- New Year's week options expiration playbook data\n- Fading volume ahead of December 28 market close\n\n*[View on Polymarket](https://polymarket.com/event/tsla-up-or-down-on-december-28-2026)*\n\n---\n\n## 5. ₿ ETH Crashes Below $1,600 Before Expiry\n\n**12% YES** | **-41.5%** (24h) | Vol: $16,184\n\nEthereum's price plunged to $1,533, crashing the probability of closing above $1,600 down to 12% with a massive 41.5% drop in 24 hours. Spot ETF outflows and shifting bracket odds toward $1,500-$1,600 accelerated the bearish momentum just one day before settlement.\n\n**Key Drivers:**\n- Spot Ethereum ETF sustained capital outflows\n- ETH spot price dropping to $1,533\n- Polymarket brackets shifting to $1,500-$1,600 range\n\n*[View on Polymarket](https://polymarket.com/event/ethereum-above-1600-on-december-29-2026)*\n\n---\n\n## 6. 🔥 Micron Plummets 40.5% Ahead of Ex-Dividend Date\n\n**3% YES** | **-40.5%** (24h) | Vol: $1,229\n\nMicron shares dropped sharply by $53 in a single day despite beating earnings estimates, heading toward the December 28 ex-dividend date. This intense sell-off caused the Polymarket probability of an 'Up' close to collapse by 40.5% down to 3%.\n\n**Key Drivers:**\n- Micron stock fell $53 in a single day despite beating estimates\n- Heavy selling pressure ahead of the December 28 ex-dividend date\n- Stock experienced a four-day slide down to $760.19\n\n*[View on Polymarket](https://polymarket.com/event/mu-up-or-down-on-december-28-2026)*\n\n---\n\n## 7. 📊 Will Tesla (TSLA) close above $380 on December 28?\n\n**95% YES** | **+39.9%** (24h) | Vol: $1,748\n\nInsight generation encountered an error. Raw market data shown.\n\n**Key Drivers:**\n- Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https:/\n\n*[View on Polymarket](https://polymarket.com/event/tsla-close-above-380-on-december-28-2026)*\n\n---\n\n## 8. ₿ Bitcoin Fails to Hold $50K\n\n**10% YES** | **-39.5%** (24h) | Vol: $13,701\n\nBitcoin's probability dropped 39.5% to 10% after failing to hold the $50K level during Christmas week. Thin ETF demand and a Christmas rally fade to around $46,684 crushed upward momentum.\n\n**Key Drivers:**\n- Bitcoin failed to hold $50K key psychological level\n- Christmas rally faded with thin spot ETF demand\n- BTC dropped to $46,684 amid $77M ETF outflows\n\n*[View on Polymarket](https://polymarket.com/event/btc-updown-5m-1798483800)*\n\n---\n\n*Source: [PolyLens](https://www.hika.fyi) — free AI prediction market intelligence, updated every 8 hours*\n*[Subscribe to the 8-hour email digest](https://www.hika.fyi)*"
 }
